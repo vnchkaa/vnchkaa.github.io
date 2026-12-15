@@ -1,0 +1,7 @@
+# Общие настройки сайта. Меняйте только то, что после двоеточия.
+site_url: https://vnchkaa.github.io
+custom_domain: 
+email: vdemidkin4@gmail.com
+instagram: https://www.instagram.com/vnchkaa/
+telegram: https://t.me/vnchkaa
+youtube: https://www.youtube.com/@vnchkaa

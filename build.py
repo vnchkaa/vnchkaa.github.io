@@ -1,0 +1,450 @@
+#!/usr/bin/env python3
+"""Сборка сайта-портфолио Вани Демидкина.
+
+Читает папку content/ и собирает готовый сайт в папку docs/.
+На GitHub это происходит автоматически после каждого сохранения.
+Локально:  pip install markdown pillow  →  python3 build.py
+"""
+import re, html, json, shutil
+from pathlib import Path
+from datetime import date
+
+import markdown
+from PIL import Image, ImageOps
+
+ROOT = Path(__file__).parent
+CONTENT = ROOT / "content"
+STATIC = ROOT / "static"
+OUT = ROOT / "docs"
+
+LANGS = ["ru", "en"]
+CATS = ["art", "curating", "education"]
+PAGES = ["lectures", "texts"]  # особые страницы в «Образовательной»
+
+T = {
+    "ru": {
+        "first": "Ваня", "last": "Демидкин", "name": "Ваня Демидкин",
+        "cats": {"art": "Художественная деятельность", "curating": "Кураторская деятельность",
+                 "education": "Образовательная деятельность"},
+        "nav": {"art": "Художественная", "curating": "Кураторская", "education": "Образовательная"},
+        "sub": {"author": "Авторские проекты", "participant": "Участие", None: "Проекты"},
+        "other": "En", "more": "Лекции и тексты", "photos": "Фото",
+        "meta_note": "*Компания Meta, которой принадлежит Instagram, признана экстремистской и запрещена на территории РФ.",
+    },
+    "en": {
+        "first": "Vanya", "last": "Demidkin", "name": "Vanya Demidkin",
+        "cats": {"art": "Artistic practice", "curating": "Curatorial practice",
+                 "education": "Educational practice"},
+        "nav": {"art": "Artistic", "curating": "Curatorial", "education": "Educational"},
+        "sub": {"author": "Own projects", "participant": "Participation", None: "Projects"},
+        "other": "Ru", "more": "Lectures and texts", "photos": "Photos",
+        "meta_note": "",
+    },
+}
+TYPE_WORDS = {"участие": "participant", "participant": "participant", "авторский": "author", "author": "author"}
+DESC_WORDS = ("описание", "description")
+MEDIA_WORDS = ("фото", "афиш", "программа", "материалы", "видео", "photo", "poster", "program", "material", "video")
+
+
+# ---------- чтение файлов ----------
+def read_kv(text):
+    out = {}
+    for line in text.splitlines():
+        line = line.strip()
+        if line and not line.startswith("#") and ":" in line:
+            k, v = line.split(":", 1)
+            out[k.strip().lower()] = v.strip()
+    return out
+
+
+def read_md(path):
+    text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    meta = {}
+    if text.startswith("---"):
+        _, fm, text = text.split("---", 2)
+        meta = read_kv(fm)
+    return meta, text.strip()
+
+
+site = read_kv((CONTENT / "site.txt").read_text(encoding="utf-8"))
+SITE_URL = site["site_url"].rstrip("/")
+
+
+def esc(s):
+    return html.escape(s or "", quote=True)
+
+
+def plain(htmltext, n=180):
+    s = re.sub(r"<[^>]+>", " ", htmltext or "")
+    s = html.unescape(re.sub(r"\s+", " ", s)).strip()
+    return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
+
+
+def first_sentence(htmltext, n=110):
+    m0 = re.search(r"<p>(.*?)</p>", htmltext or "", re.S)
+    if m0 and len(plain(m0.group(1))) < 60:
+        return plain(m0.group(1))
+    s = plain(htmltext, 400)
+    m = re.match(r"(.+?[.!?…])(\s|$)", s)
+    s = m.group(1) if m else s
+    return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
+
+
+# ---------- фото ----------
+def publish_image(src: Path, dst: Path):
+    """Копирует фото в сайт, большие — уменьшает до 2000 px. Возвращает (ширина, высота)."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        im = ImageOps.exif_transpose(Image.open(src))
+    except Exception:
+        shutil.copy(src, dst)
+        return None
+    if max(im.size) > 2000 or src.stat().st_size > 900_000:
+        im.thumbnail((2000, 2000))
+        if dst.suffix.lower() in (".jpg", ".jpeg"):
+            im.convert("RGB").save(dst, quality=82, progressive=True)
+        else:
+            im.save(dst)
+    else:
+        shutil.copy(src, dst)
+    return im.size
+
+
+# ---------- Markdown → блоки страницы ----------
+MD = markdown.Markdown(extensions=["nl2br", "sane_lists"])
+
+
+def md_html(text, img_base):
+    MD.reset()
+    h = MD.convert(text)
+    # картинки: относительные имена → путь на сайте
+    h = re.sub(r'<img alt="([^"]*)" src="(?!https?:|/)([^"]+)"', lambda m: f'<img alt="{m.group(1)}" src="{img_base}{m.group(2)}"', h)
+    # абзац только из картинок → галерея (картинки на соседних строках — один ряд)
+    def gallery(m):
+        imgs = re.findall(r"<img[^>]+>", m.group(1))
+        n = len(imgs)
+        cols = 1 if n == 1 else (2 if n in (2, 4) else 3)
+        imgs = [i.replace("<img", '<img loading="lazy" decoding="async"').replace(" />", ">") for i in imgs]
+        return f'<div class="gallery" style="--cols:{cols}">{"".join(imgs)}</div>'
+    h = re.sub(r"<p>((?:\s*<img[^>]+>\s*(?:<br\s*/?>)?\s*)+)</p>", gallery, h)
+    # строка только со ссылкой на YouTube → видео
+    def video(m):
+        y = re.search(r"(?:youtu\.be/|v=|embed/)([\w-]{11})", m.group(1))
+        if not y:
+            return m.group(0)
+        return (f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{y.group(1)}" '
+                f'title="YouTube" loading="lazy" allowfullscreen></iframe></div>')
+    h = re.sub(r"<p>(?:<a href=\"[^\"]+\">)?(https?://(?:www\.)?(?:youtube\.com|youtu\.be)/\S+?)(?:</a>)?</p>", video, h)
+    # внешние ссылки — в новой вкладке
+    h = re.sub(r'<a href="(https?:[^"]+)">', r'<a href="\1" target="_blank" rel="noopener">', h)
+    return h
+
+
+def sections(text):
+    out, cur = [], {"title": None, "text": []}
+    for line in text.split("\n"):
+        m = re.match(r"^#{2,3}\s+(.*?)\s*:?\s*$", line)
+        if m:
+            out.append(cur)
+            cur = {"title": m.group(1), "text": []}
+        else:
+            cur["text"].append(line)
+    out.append(cur)
+    return [dict(s, text="\n".join(s["text"]).strip()) for s in out if "\n".join(s["text"]).strip()]
+
+
+def structure(text, img_base):
+    """lead — крупный текст справа; meta — секции слева; media — фото внизу."""
+    lead, meta, media = [], [], []
+    for s in sections(text):
+        h = md_html(s["text"], img_base)
+        t = (s["title"] or "").lower()
+        has_media = 'class="gallery"' in h or 'class="video"' in h
+        is_desc = s["title"] is None or t.startswith(DESC_WORDS)
+        if not has_media:
+            (lead if is_desc else meta).append({"title": None if is_desc else s["title"], "html": h})
+            continue
+        if any(t.startswith(w) for w in MEDIA_WORDS):
+            media.append({"title": s["title"], "html": h})
+            continue
+        # текст из секции — наверх, фото — вниз
+        parts = re.split(r'(<div class="(?:gallery|video)".*?</div>(?:</div>)?)', h, flags=re.S)
+        txt = "".join(p for p in parts if not p.startswith('<div class="gallery"') and not p.startswith('<div class="video"'))
+        med = "".join(p for p in parts if p.startswith('<div class="gallery"') or p.startswith('<div class="video"'))
+        if txt.strip():
+            (lead if is_desc else meta).append({"title": None if is_desc else s["title"], "html": txt})
+        media.append({"title": None, "html": med})
+    return {"lead": "".join(x["html"] for x in lead), "meta": meta, "media": media}
+
+
+def year_key(years):
+    nums = [int(x) if len(x) == 4 else 2000 + int(x) for x in re.findall(r"\d{2,4}", years or "")]
+    return (max(nums) if nums else 0, min(nums) if nums else 0)
+
+
+# ---------- сбор контента ----------
+def load_projects():
+    items = []
+    for cat in CATS:
+        for folder in sorted((CONTENT / cat).iterdir()):
+            if not folder.is_dir() or folder.name in PAGES:
+                continue
+            p = {"slug": folder.name, "category": cat, "folder": folder}
+            for lang in LANGS:
+                f = folder / f"{lang}.md"
+                if not f.exists():
+                    continue
+                meta, body = read_md(f)
+                img_base = f"/media/{cat}/{folder.name}/"
+                d = structure(body, img_base)
+                d["title"] = meta.get("title") or folder.name
+                p[lang] = d
+                p.setdefault("years", meta.get("years", ""))
+                p.setdefault("sub", TYPE_WORDS.get(meta.get("type", "").lower()))
+                if meta.get("cover"):
+                    p.setdefault("cover", img_base + meta["cover"])
+                p.setdefault("order", meta.get("order"))
+            if "ru" not in p:
+                continue
+            if not p.get("cover"):
+                m = re.search(r'src="(/media/[^"]+)"', "".join(x["html"] for x in p["ru"]["media"]))
+                p["cover"] = m.group(1) if m else None
+            items.append(p)
+    items.sort(key=lambda p: (int(p["order"]) if p.get("order") else 0, year_key(p["years"])), reverse=True)
+    return items
+
+
+def prefix(lang):
+    return "/" if lang == "ru" else "/en/"
+
+
+def page(lang, path, title, description, body, image=None, alt_path=None, extra_head="", body_class=""):
+    t = T[lang]
+    other = "en" if lang == "ru" else "ru"
+    alt_path = path if alt_path is None else alt_path
+    url = SITE_URL + prefix(lang) + path
+    alt_url = SITE_URL + prefix(other) + alt_path
+    ru_url = url if lang == "ru" else alt_url
+    en_url = url if lang == "en" else alt_url
+    full_title = title if title == t["name"] else f"{title} — {t['name']}"
+    og_img = SITE_URL + (image or "/static/portrait.jpg")
+    nav = ""
+    for c in CATS:
+        cur = ' aria-current="page"' if path.startswith(c + "/") else ""
+        nav += f'<a href="{prefix(lang)}{c}/"{cur}>{t["nav"][c]}</a>'
+    cls = body_class or ("home" if path == "" else "")
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(full_title)}</title>
+<meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="ru" href="{ru_url}">
+<link rel="alternate" hreflang="en" href="{en_url}">
+<link rel="alternate" hreflang="x-default" href="{ru_url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{t['name']}">
+<meta property="og:title" content="{esc(full_title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{og_img}">
+<meta property="og:locale" content="{'ru_RU' if lang == 'ru' else 'en_US'}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+{extra_head}
+</head>
+<body class="{cls}">
+<header class="site-header">
+  <a class="h-first" href="{prefix(lang)}">{t['first']}</a>
+  <a class="h-last" href="{prefix(lang)}">{t['last']}</a>
+  <nav class="nav" aria-label="{'Разделы' if lang == 'ru' else 'Sections'}">{nav}</nav>
+  <a class="lang" href="{prefix(other)}{alt_path}" hreflang="{other}" lang="{other}">{t['other']}</a>
+</header>
+<main>
+{body}
+</main>
+<footer class="site-footer">
+  <span>© {date.today().year} {t['name']}</span>
+  <a href="mailto:{site['email']}">{site['email']}</a>
+</footer>
+<script src="/static/lightbox.js" defer></script>
+</body>
+</html>
+"""
+
+
+def write(path, text):
+    p = OUT / path.lstrip("/")
+    if path.endswith("/") or path == "":
+        p = p / "index.html"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(text, encoding="utf-8")
+
+
+def table(label, rows_html, extra_class=""):
+    return f'<section class="table {extra_class}"><h2 class="t-label">{label}</h2>{rows_html}</section>'
+
+
+def project_body(lang, cat, d, years, wide=False):
+    t = T[lang]
+    meta = ""
+    for m in d.get("meta", []):
+        head = "<h3>" + esc(m["title"]) + "</h3>" if m["title"] else ""
+        meta += '<div class="m-block">' + head + m["html"] + "</div>"
+    media = "".join(table(esc(m["title"] or t["photos"]), f'<div class="media">{m["html"]}</div>', "t-media")
+                    for m in d.get("media", []) if m["html"].strip())
+    grey = f'<span class="grey">{esc(years)}</span>' if years else ""
+    return f"""
+<article class="project">
+  <section class="hero"><h1 class="big"><span>{esc(d['title'])}</span>{grey}</h1></section>
+  <section class="split{' wide' if wide else ''}">
+    <div class="meta">
+      <p><a href="{prefix(lang)}{cat}/">{t['cats'][cat]}</a></p>
+      {meta}
+    </div>
+    <div class="lead">{d['lead']}</div>
+  </section>
+  {media}
+</article>
+"""
+
+
+def build():
+    projects = load_projects()
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    shutil.copytree(STATIC, OUT / "static")
+
+    # фото всех проектов и страниц
+    for cat in CATS:
+        for folder in (CONTENT / cat).iterdir():
+            if folder.is_dir():
+                for f in folder.iterdir():
+                    if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp"):
+                        publish_image(f, OUT / "media" / cat / folder.name / f.name)
+
+    special = {}
+    for key in PAGES:
+        folder = CONTENT / "education" / key
+        special[key] = {}
+        for lang in LANGS:
+            meta, body = read_md(folder / f"{lang}.md")
+            d = structure(body, f"/media/education/{key}/")
+            d["title"] = meta.get("title", key)
+            special[key][lang] = d
+
+    urls = []
+    for lang in LANGS:
+        t = T[lang]
+        hmeta, hbody = read_md(CONTENT / "home" / f"{lang}.md")
+        bio_md, *cv_parts = re.split(r"^##\s+", hbody, flags=re.M)
+
+        # ---------- Главная ----------
+        note = "*" if t["meta_note"] else ""
+        footnote = '<p class="footnote">' + t["meta_note"] + "</p>" if t["meta_note"] else ""
+        links = (f'<a href="{site["instagram"]}" rel="me" target="_blank">Instagram</a>{note}<span class="sep">|</span>'
+                 f'<a href="{site["telegram"]}" rel="me" target="_blank">Telegram</a><span class="sep">|</span>'
+                 f'<a href="{site["youtube"]}" rel="me" target="_blank">YouTube</a>')
+        cv = ""
+        for part in cv_parts:
+            title, _, rows = part.partition("\n")
+            rows_html = ""
+            for line in rows.strip().splitlines():
+                c = [esc(x.strip()) for x in line.split("|")] + ["", "", ""]
+                if line.strip():
+                    rows_html += (f'<div class="row"><span class="c-years">{c[0]}</span><span class="c-main">'
+                                  f'<span class="r-title">{c[1]}</span><span class="r-sub">{c[2]}</span></span></div>')
+            cv += table(esc(title.strip()), rows_html)
+        bio = md_html(bio_md.strip(), "/")
+        body = f"""
+<section class="hero">
+  <h1 class="big"><span>{t['name']}</span><span class="grey">{esc(hmeta.get('role', ''))}</span></h1>
+</section>
+<section class="split">
+  <div class="meta">
+    <p class="links">{links}</p>
+    {footnote}
+  </div>
+  <div class="lead">{bio}</div>
+</section>
+{cv}
+"""
+        person = {
+            "@context": "https://schema.org", "@type": "Person", "name": t["name"],
+            "alternateName": ["Ваня Демидкин", "Vanya Demidkin", "Ivan Demidkin", "Иван Демидкин"],
+            "jobTitle": hmeta.get("role", ""), "url": SITE_URL + prefix(lang),
+            "image": SITE_URL + "/static/portrait.jpg",
+            "sameAs": [site["instagram"], site["telegram"], site["youtube"]],
+        }
+        ld = f'<script type="application/ld+json">{json.dumps(person, ensure_ascii=False)}</script>'
+        write(prefix(lang), page(lang, "", t["name"], plain(bio, 160), body, extra_head=ld))
+        urls.append(prefix(lang))
+
+        # ---------- Разделы и проекты ----------
+        for cat in CATS:
+            items = [p for p in projects if p["category"] == cat and p.get(lang)]
+            groups = [("author", [p for p in items if p.get("sub") != "participant"]),
+                      ("participant", [p for p in items if p.get("sub") == "participant"])] \
+                if cat == "art" else [(None, items)]
+            lists = ""
+            for sub, group in groups:
+                if group:
+                    lists += table(t["sub"][sub], "".join(
+                        f'<a class="row" href="{prefix(lang)}{cat}/{p["slug"]}/">'
+                        f'<span class="c-years">{esc(p["years"])}</span>'
+                        f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
+                        f'<span class="r-sub">{esc(first_sentence(p[lang]["lead"]))}</span></span></a>'
+                        for p in group))
+            if cat == "education":
+                lists += table(t["more"], "".join(
+                    f'<a class="row" href="{prefix(lang)}education/{key}/"><span class="c-years"></span>'
+                    f'<span class="c-main"><span class="r-title">{esc(special[key][lang]["title"])}</span>'
+                    f'<span class="r-sub">{esc(first_sentence(special[key][lang]["lead"]))}</span></span></a>'
+                    for key in PAGES))
+            body = f'<section class="hero"><h1 class="big"><span>{t["cats"][cat]}</span></h1></section>{lists}'
+            desc = f'{t["cats"][cat]}: ' + ", ".join(p[lang]["title"] for p in items[:10])
+            write(f"{prefix(lang)}{cat}/", page(lang, f"{cat}/", t["cats"][cat], desc, body))
+            urls.append(f"{prefix(lang)}{cat}/")
+
+            for p in items:
+                d = p[lang]
+                path = f"{cat}/{p['slug']}/"
+                other = "en" if lang == "ru" else "ru"
+                alt = path if p.get(other) else f"{cat}/"
+                write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]),
+                                                    project_body(lang, cat, d, p["years"]),
+                                                    image=p.get("cover"), alt_path=alt))
+                urls.append(f"{prefix(lang)}{path}")
+
+        for key in PAGES:
+            d = special[key][lang]
+            path = f"education/{key}/"
+            write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]),
+                                                project_body(lang, "education", d, "", wide=True)))
+            urls.append(f"{prefix(lang)}{path}")
+
+    body = ('<section class="hero"><h1 class="big"><span>404</span><span class="grey">Страница не найдена · Page not found</span></h1></section>'
+            '<p><a href="/">На главную</a> · <a href="/en/">Home</a></p>')
+    (OUT / "404.html").write_text(page("ru", "", "404", "Страница не найдена", body, body_class="notfound"), encoding="utf-8")
+
+    today = date.today().isoformat()
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm += [f"<url><loc>{SITE_URL}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]
+    sm.append("</urlset>")
+    (OUT / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    (OUT / ".nojekyll").write_text("")
+    if site.get("custom_domain"):
+        (OUT / "CNAME").write_text(site["custom_domain"] + "\n")
+    missing = [f'{p["category"]}/{p["slug"]}' for p in projects if not p.get("en")]
+    print(f"Готово: {len(urls)} страниц. Без английской версии: {len(missing)}")
+    for m in missing:
+        print("  ", m)
+
+
+if __name__ == "__main__":
+    build()
