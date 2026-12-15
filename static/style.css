@@ -8,7 +8,7 @@
   font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
 body { margin: 0; background: #fff; color: var(--fg); font-size: 20px; line-height: 1.3; font-weight: 500; }
 a { color: inherit; text-decoration: none; }
 img { max-width: 100%; height: auto; display: block; }
@@ -16,7 +16,7 @@ img { max-width: 100%; height: auto; display: block; }
 /* Хедер: четыре колонки, как в референсе */
 .site-header {
   position: sticky; top: 0; z-index: 5; background: #fff;
-  display: grid; grid-template-columns: 2fr 1.8fr 0.2fr; gap: var(--gap);
+  display: grid; grid-template-columns: 1fr auto auto; column-gap: 40px; gap: var(--gap);
   padding: 14px var(--pad); align-items: baseline;
 }
 .nav { display: flex; gap: 28px; white-space: nowrap; }
@@ -77,10 +77,6 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
 
 .site-footer { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); padding: 10px var(--pad) 28px; border-top: 2px solid var(--fg); margin: 0 var(--pad); padding-left: 0; padding-right: 0; font-size: 18px; }
 .pad { padding: 0; }
-
-@media (max-width: 1240px) and (min-width: 861px) {
-  .site-header { grid-template-columns: 1fr auto auto; gap: 40px; }
-}
 
 @media (max-width: 860px) {
   body { font-size: 18px; }
