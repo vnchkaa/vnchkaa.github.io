@@ -5,7 +5,7 @@
 На GitHub это происходит автоматически после каждого сохранения.
 Локально:  pip install markdown pillow  →  python3 build.py
 """
-import re, html, json, shutil
+import re, html, json, shutil, hashlib
 from pathlib import Path
 from datetime import date
 
@@ -214,6 +214,16 @@ def load_projects():
     return items
 
 
+def asset_version():
+    h = hashlib.md5()
+    for f in sorted(STATIC.iterdir()):
+        h.update(f.read_bytes())
+    return h.hexdigest()[:8]
+
+
+VER = asset_version()
+
+
 def prefix(lang):
     return "/" if lang == "ru" else "/en/"
 
@@ -253,7 +263,7 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
 <meta property="og:locale" content="{'ru_RU' if lang == 'ru' else 'en_US'}">
 {og_tags}
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/style.css?v={VER}">
 {extra_head}
 </head>
 <body class="{cls}">
@@ -269,7 +279,7 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
   <span>© {date.today().year} {t['name']}</span>
   <a href="mailto:{site['email']}">{site['email']}</a>
 </footer>
-<script src="/static/lightbox.js" defer></script>
+<script src="/static/lightbox.js?v={VER}" defer></script>
 </body>
 </html>
 """

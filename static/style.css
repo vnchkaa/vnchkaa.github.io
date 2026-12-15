@@ -19,7 +19,7 @@ img { max-width: 100%; height: auto; display: block; }
   display: grid; grid-template-columns: 2fr 1.8fr 0.2fr; gap: var(--gap);
   padding: 14px var(--pad); align-items: baseline;
 }
-.nav { display: flex; gap: 28px; flex-wrap: wrap; }
+.nav { display: flex; gap: 28px; white-space: nowrap; }
 .nav a[aria-current="page"], .nav a:hover, .lang:hover, .h-name:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .lang { justify-self: end; }
 
@@ -78,10 +78,14 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
 .site-footer { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); padding: 10px var(--pad) 28px; border-top: 2px solid var(--fg); margin: 0 var(--pad); padding-left: 0; padding-right: 0; font-size: 18px; }
 .pad { padding: 0; }
 
+@media (max-width: 1240px) and (min-width: 861px) {
+  .site-header { grid-template-columns: 1fr auto auto; gap: 40px; }
+}
+
 @media (max-width: 860px) {
   body { font-size: 18px; }
   .site-header { grid-template-columns: 1fr auto; gap: 6px 10px; }
-  .nav { grid-column: 1 / -1; grid-row: 2; gap: 14px; font-size: 15px; }
+  .nav { grid-column: 1 / -1; grid-row: 2; gap: 10px; font-size: 13.5px; flex-wrap: wrap; letter-spacing: -0.01em; }
   .split { grid-template-columns: 1fr; gap: 28px; }
   .split .lead { order: -1; }
   .row { grid-template-columns: 1fr; gap: 0; }
