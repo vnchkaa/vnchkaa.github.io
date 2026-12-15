@@ -16,11 +16,11 @@ img { max-width: 100%; height: auto; display: block; }
 /* Хедер: четыре колонки, как в референсе */
 .site-header {
   position: sticky; top: 0; z-index: 5; background: #fff;
-  display: grid; grid-template-columns: 1fr 1fr 1.8fr 0.2fr; gap: var(--gap);
+  display: grid; grid-template-columns: 2fr 1.8fr 0.2fr; gap: var(--gap);
   padding: 14px var(--pad); align-items: baseline;
 }
 .nav { display: flex; gap: 28px; flex-wrap: wrap; }
-.nav a[aria-current="page"], .nav a:hover, .lang:hover, .h-first:hover, .h-last:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.nav a[aria-current="page"], .nav a:hover, .lang:hover, .h-name:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .lang { justify-self: end; }
 
 main { padding: 0 var(--pad) 80px; }
@@ -80,8 +80,7 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
 
 @media (max-width: 860px) {
   body { font-size: 18px; }
-  .site-header { grid-template-columns: auto 1fr auto; gap: 6px 10px; }
-  .h-last { justify-self: start; }
+  .site-header { grid-template-columns: 1fr auto; gap: 6px 10px; }
   .nav { grid-column: 1 / -1; grid-row: 2; gap: 14px; font-size: 15px; }
   .split { grid-template-columns: 1fr; gap: 28px; }
   .split .lead { order: -1; }
@@ -94,6 +93,6 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
 }
 
 /* На главной имя уже крупно в заголовке — в шапке его не показываем */
-.home .h-first, .home .h-last { visibility: hidden; }
+.home .h-name { visibility: hidden; }
 .links .sep { margin: 0 0.5em; color: var(--grey); }
 .footnote { color: var(--grey); font-size: 14px; line-height: 1.35; max-width: 26em; margin-top: 24px !important; }

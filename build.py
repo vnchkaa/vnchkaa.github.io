@@ -29,7 +29,7 @@ T = {
         "nav": {"art": "Художественная", "curating": "Кураторская", "education": "Образовательная"},
         "sub": {"author": "Авторские проекты", "participant": "Участие", None: "Проекты"},
         "other": "En", "more": "Лекции и тексты", "photos": "Фото",
-        "meta_note": "*Компания Meta, которой принадлежит Instagram, признана экстремистской и запрещена на территории РФ.",
+        "meta_note": "*Компания Meta, которой принадлежит Instagram, признана экстремистской и запрещена в РФ.",
     },
     "en": {
         "first": "Vanya", "last": "Demidkin", "name": "Vanya Demidkin",
@@ -227,7 +227,8 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
     ru_url = url if lang == "ru" else alt_url
     en_url = url if lang == "en" else alt_url
     full_title = title if title == t["name"] else f"{title} — {t['name']}"
-    og_img = SITE_URL + (image or "/static/portrait.jpg")
+    og_tags = (f'<meta property="og:image" content="{SITE_URL + image}">\n<meta name="twitter:card" content="summary_large_image">'
+               if image else '<meta name="twitter:card" content="summary">')
     nav = ""
     for c in CATS:
         cur = ' aria-current="page"' if path.startswith(c + "/") else ""
@@ -249,17 +250,15 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
 <meta property="og:title" content="{esc(full_title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{og_img}">
 <meta property="og:locale" content="{'ru_RU' if lang == 'ru' else 'en_US'}">
-<meta name="twitter:card" content="summary_large_image">
+{og_tags}
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/static/style.css">
 {extra_head}
 </head>
 <body class="{cls}">
 <header class="site-header">
-  <a class="h-first" href="{prefix(lang)}">{t['first']}</a>
-  <a class="h-last" href="{prefix(lang)}">{t['last']}</a>
+  <a class="h-name" href="{prefix(lang)}">{t['name']}</a>
   <nav class="nav" aria-label="{'Разделы' if lang == 'ru' else 'Sections'}">{nav}</nav>
   <a class="lang" href="{prefix(other)}{alt_path}" hreflang="{other}" lang="{other}">{t['other']}</a>
 </header>
@@ -377,7 +376,6 @@ def build():
             "@context": "https://schema.org", "@type": "Person", "name": t["name"],
             "alternateName": ["Ваня Демидкин", "Vanya Demidkin", "Ivan Demidkin", "Иван Демидкин"],
             "jobTitle": hmeta.get("role", ""), "url": SITE_URL + prefix(lang),
-            "image": SITE_URL + "/static/portrait.jpg",
             "sameAs": [site["instagram"], site["telegram"], site["youtube"]],
         }
         ld = f'<script type="application/ld+json">{json.dumps(person, ensure_ascii=False)}</script>'

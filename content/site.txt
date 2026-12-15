@@ -3,5 +3,5 @@ site_url: https://vnchkaa.github.io
 custom_domain: 
 email: vdemidkin4@gmail.com
 instagram: https://www.instagram.com/vnchkaa/
-telegram: https://t.me/vnchkaa
+telegram: https://t.me/s/pshperform
 youtube: https://www.youtube.com/@vnchkaa
