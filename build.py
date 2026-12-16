@@ -311,7 +311,6 @@ def project_body(lang, cat, d, years, wide=False):
   <section class="hero"><h1 class="big"><span>{esc(d['title'])}</span>{grey}</h1></section>
   <section class="split{' wide' if wide else ''}">
     <div class="meta">
-      <p><a href="{prefix(lang)}{cat}/">{t['cats'][cat]}</a></p>
       {meta}
     </div>
     <div class="lead">{d['lead']}</div>
