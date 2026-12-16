@@ -2,9 +2,7 @@
 role: Artist, curator
 ---
 
-I’m a multidisciplinary artist and curator from Russia with a background in theatre and performance art. My research is focused on the social and political impact on art. I’m also interested in participatory projects that involve different communities.
-
-My practices include curating, directing, teaching and writing through a variety of mediums.
+I’m a multidisciplinary artist and curator from Russia with a background in theatre and performance art. My research is focused on the social and political impact on art. I’m also interested in participatory projects that involve different communities. My practices include curating, directing, teaching and writing through a variety of mediums.
 
 ## Education
 
