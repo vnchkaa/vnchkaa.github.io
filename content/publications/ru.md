@@ -11,13 +11,13 @@ syg.ma: [Частное свидетельство как документ эп�
 Искусство кино: [Интервью о фестивале «Хрупкий» в печатном журнале «Искусство кино»](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Пространство: [Сайт-специфик театр в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (Как прошел первый фестиваль «Место — Действие»)
 Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О реконструкциях перформансов прошлого в проекте «Необъяснимо прекрасно»)
-Пространство: [Интервью о мастер-классах по реконструкции перформансов прошлого](https://telegra.ph/Flyuksus-06-17)
-syg.ma: [Интервью со мной о спектакле «Ракеты» в Центре им. Мейерхольда](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem)
-Артузел: [Другое интервью о создании спектакля «Ракеты» в Центре им. Мейерхольда](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove)
-Бумага: [Интервью о создании независимого подкаста «Медлячок»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/)
-ПТЖ: [Интервью в «Петербургском театральном журнале» о моем пути в театре](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/)
+Пространство: [Флюксус](https://telegra.ph/Flyuksus-06-17) (О воркшопе по реконструкции перформансов прошлого)
+syg.ma: [Ракеты и конфеты: гид по спектаклю о связи всего со всем](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (Интервью с командой спектакля в Центре им. Мейерхольда)
+Артузел: [Как создать спектакль из трех пьес на основе алгоритма](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (О спектакле «Ракеты взлетают и разбиваются рассыпаются в воздухе»)
+Бумага: [«Чтобы не танцевать с мальчиками, Маша стала волком»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (О создании подкаста про медленные танцы в летних лагерях)
+ПТЖ: [«Это позиция незнания, но мне кажется, что только так сегодня и возможно существовать»](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (Программное интервью в «Петербургском театральном журнале»)
 Бумага: [Интервью о цифровом искусстве](https://paperpaper.io/kak-razbogatet-v-metavselennoj-v-nau/)
-syg.ma: [Интервью о том, как писать заявки на гранты](https://syg.ma/@bbe/gayd-kak-vyigrat-grant)
+syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (О принципах поиска финансирования на проекты)
 
 ## Рецензии на мои проекты
 
