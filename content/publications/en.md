@@ -35,7 +35,7 @@ Garage Museum: [After the performance](https://garagemca.org/event/ilmira-boloty
 2019–2022: [Against Theatre](https://podcast.ru/1473455023) (A podcast about contemporary theatre that doesn’t exist)
 2021: [Only Ours](https://podcast.ru/1590815616) (A podcast about the unexplored figure of Soviet director and teacher Z. Ya. Korogodsky)
 
-## My articles and publications (selected)
+## Selected articles
 
 Wonderzine: [What is happening to Russian theatre during the war](https://telegra.ph/wonderzine-chto-proishodit-s-rossijskim-teatrom-vo-vremya-vojny-09-13)
 Teatr.: [How to stage an opera in the Komi-Permyak language in a botanical garden](https://oteatre.info/istoriya-nemhata/)
@@ -67,7 +67,6 @@ Medium: [A second selection and analysis of new theatre podcasts](https://podcas
 Spectate: [Translation of a chapter from Bojana Kunst’s book “Artist at Work: Proximity of Art and Capitalism”. Part 1](https://spectate.ru/bojana-subj/)
 Spectate: [Translation of a chapter from Bojana Kunst’s book “Artist at Work: Proximity of Art and Capitalism”. Part 2](https://spectate.ru/bojana-subj2/)
 
-50 articles on design and art for [Tochka Zreniya](https://bangbangeducation.ru/point/authors/vnchkaa/) magazine; created and ran a [blog](https://t.me/s/pshperform) with 2,500 readers for 9 years and a [blog](https://t.me/s/contemporaryartbbe) with 5,400 readers for 3 years
 
 ## Texts I edited
 
