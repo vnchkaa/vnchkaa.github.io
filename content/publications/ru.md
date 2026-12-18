@@ -16,7 +16,6 @@ syg.ma: [Ракеты и конфеты: гид по спектаклю о св�
 Артузел: [Как создать спектакль из трех пьес на основе алгоритма](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (О спектакле «Ракеты взлетают и разбиваются рассыпаются в воздухе»)
 Бумага: [«Чтобы не танцевать с мальчиками, Маша стала волком»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (О создании подкаста про медленные танцы в летних лагерях)
 ПТЖ: [«Это позиция незнания, но мне кажется, что только так сегодня и возможно существовать»](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (Программное интервью в «Петербургском театральном журнале»)
-Бумага: [Интервью о цифровом искусстве](https://paperpaper.io/kak-razbogatet-v-metavselennoj-v-nau/)
 syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (О принципах поиска финансирования на проекты)
 
 ## Рецензии на мои проекты
