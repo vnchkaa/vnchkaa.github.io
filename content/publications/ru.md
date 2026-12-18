@@ -7,7 +7,7 @@ title: Публикации
 syg.ma: [Частное свидетельство как документ эпохи](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Перевод интервью из словацкого журнала kød)
 Крапива: [Слова и действия проекта «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (Интервью о проектах петербургской театральной компании)
 Бумага: [Кураторы фестиваля «Хрупкий» — о горизонтальных связях и эмиграции](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/)
-Пространство: [Интервью о деятельности театрального фестиваля «Хрупкий»](https://telegra.ph/SILA-TAJNY-04-08)
+Пространство: [Сила тайны](https://telegra.ph/SILA-TAJNY-04-08) (Интервью о театральном фестивале «Хрупкий»)
 Искусство кино: [Интервью о фестивале «Хрупкий» в печатном журнале «Искусство кино»](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Пространство: [Интервью о том, как прошел фестиваль «Место — Действие» в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28)
 Афиша: [Интервью о серии реконструкций перформансов прошлого «Необъяснимо прекрасно»](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/)
