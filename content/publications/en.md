@@ -20,15 +20,15 @@ syg.ma: [Guide: how to win a grant](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) 
 
 ## Reviews of my projects
 
-Teatr.: [Review of the performance “Rockets” in the leading Russian-language theatre magazine](https://oteatre.info/hod-veshhej-dva-spektaklya-festivalya-noname/)
-Teatr.: [Review of the festival “Fragile” in the leading Russian-language theatre magazine](https://oteatre.info/hrupkij-okazalsya-stojkim/)
-Teatr.: [Review of the project “Inexplicably Beautiful” in the leading theatre magazine](https://oteatre.info/povtorenie-i-razlichie-kontury-performativnogo-na-letnem-festivale-tochka-dostupa/)
-98mag: [Review of the festival “Place — Action” in the most popular media outlet in Kazakhstan](https://www.98mag.kz/gorod/teatr-v-logike-sobraniya-zametki-o-festivale-mesto-dejstvie/)
+Teatr.: [The course of things](https://oteatre.info/hod-veshhej-dva-spektaklya-festivalya-noname/) (On the performance “Rockets Take Off and Crash, Scatter in the Air”)
+Teatr.: [“Fragile” turned out to be resilient](https://oteatre.info/hrupkij-okazalsya-stojkim/) (Five critics and theatre scholars on the festival of performative theatre)
+Teatr.: [Repetition and difference](https://oteatre.info/povtorenie-i-razlichie-kontury-performativnogo-na-letnem-festivale-tochka-dostupa/) (On the boundaries of the performative in the project “Inexplicably Beautiful”)
+98mag: [Theatre in the logic of assembly](https://www.98mag.kz/gorod/teatr-v-logike-sobraniya-zametki-o-festivale-mesto-dejstvie/) (Notes on the second “Place — Action” festival in Bishkek)
 syg.ma: [Review of a project at the third “Place — Action” festival in one of the best-known uncensored Russian-language media](https://syg.ma/@kiesha-bashinskii/ostovy-i-suhostoi)
-Iskusstvo Kino: [Article featuring my projects in the leading Russian film magazine](https://kinoart.ru/opinions/new-russian-theater)
+Iskusstvo Kino: [Sprawling beauty](https://kinoart.ru/opinions/new-russian-theater) (On the strategies of a new generation of Russian theatre makers)
 RGISI: [Article featuring my projects, published by one of the two leading Russian theatre universities](https://www.rgisi.ru/assets/files/24645/%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%BE%D0%BD.2021.%E2%84%963%20%2837%29.pdf)
-GITIS: [Article featuring my projects, published by the other of the two leading Russian theatre universities](https://gitis.net/upload/iblock/ea7/pmmptxqv03n9rq4afbg4v5fpmcidl20y/almanach_%E2%84%962_2024_236_6%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%8F_87-105.pdf)
-Garage Museum: [Lecture at the Garage Museum of Contemporary Art including a presentation of my independent project](https://garagemca.org/event/ilmira-bolotyan-lecture-after-performance-petersburg-independent-theater)
+GITIS: [Theatre for oneself or theatre for the audience](https://gitis.net/upload/iblock/ea7/pmmptxqv03n9rq4afbg4v5fpmcidl20y/almanach_%E2%84%962_2024_236_6%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%8F_87-105.pdf) (On the problems of participation in participatory performances)
+Garage Museum: [After the performance](https://garagemca.org/event/ilmira-bolotyan-lecture-after-performance-petersburg-independent-theater) (New media of existence for St Petersburg’s independent theatre)
 
 ## My podcasts
 
