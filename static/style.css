@@ -10,7 +10,7 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
 body { margin: 0; background: #fff; color: var(--fg); font-size: 20px; line-height: 1.3; font-weight: 500; }
-a { color: inherit; text-decoration: none; }
+a { color: inherit; text-decoration: none; text-decoration-skip-ink: none; }
 img { max-width: 100%; height: auto; display: block; }
 
 /* Хедер: четыре колонки, как в референсе */
