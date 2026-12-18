@@ -147,3 +147,6 @@ div.row a:hover { text-decoration-thickness: 2px; }
 .links a:hover { text-decoration: underline !important; text-decoration-thickness: 2px !important; }
 .links:has(+ .footnote) { margin-bottom: 0 !important; }
 .home .split { align-items: baseline; }
+.home .split { margin-bottom: 43px; }
+.home .split .lead > :last-child { margin-bottom: 0; }
+@media (max-width: 860px) { .home .split { margin-bottom: 31px; } }
