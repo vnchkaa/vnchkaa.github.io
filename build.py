@@ -464,7 +464,7 @@ def build():
             cv += table(esc(title.strip()), rows_html)
         bio = md_html(bio_md.strip(), "/")
         body = f"""
-<section class="hero">
+<section class="hero hero-section">
   <h1 class="big"><span>{t['name']}</span><span class="grey">{esc(hmeta.get('role', ''))}</span></h1>
 </section>
 <section class="split">
