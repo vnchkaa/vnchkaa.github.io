@@ -9,7 +9,7 @@ Krapiva: [Words and actions of the Perfobufet project](https://syg.ma/@vnchkaa/c
 Bumaga: [How to run an independent theatre festival](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (The curators of “Fragile” on horizontal ties and emigration)
 Prostranstvo: [The power of secrecy](https://telegra.ph/SILA-TAJNY-04-08) (Interview about the theatre festival “Fragile”)
 Iskusstvo Kino: [Interview about the “Fragile” festival in the print magazine Iskusstvo Kino](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
-Prostranstvo: [Interview about how the festival “Place — Action” went in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28)
+Prostranstvo: [Site-specific theatre in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (How the first “Place — Action” festival went)
 Afisha: [Interview about “Inexplicably Beautiful”, a series of reconstructions of past performances](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/)
 Prostranstvo: [Interview about workshops on reconstructing past performances](https://telegra.ph/Flyuksus-06-17)
 syg.ma: [Interview with me about the performance “Rockets” at the Meyerhold Center](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem)

@@ -9,7 +9,7 @@ syg.ma: [Частное свидетельство как документ эп�
 Бумага: [Как проводить независимый театральный фестиваль](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (Кураторы «Хрупкого» — о горизонтальных связях и эмиграции)
 Пространство: [Сила тайны](https://telegra.ph/SILA-TAJNY-04-08) (Интервью о театральном фестивале «Хрупкий»)
 Искусство кино: [Интервью о фестивале «Хрупкий» в печатном журнале «Искусство кино»](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
-Пространство: [Интервью о том, как прошел фестиваль «Место — Действие» в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28)
+Пространство: [Сайт-специфик театр в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (Как прошел первый фестиваль «Место — Действие»)
 Афиша: [Интервью о серии реконструкций перформансов прошлого «Необъяснимо прекрасно»](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/)
 Пространство: [Интервью о мастер-классах по реконструкции перформансов прошлого](https://telegra.ph/Flyuksus-06-17)
 syg.ma: [Интервью со мной о спектакле «Ракеты» в Центре им. Мейерхольда](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem)
