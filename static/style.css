@@ -35,8 +35,8 @@ img { max-width: 100%; height: auto; display: block; }
 main { padding: 0 var(--pad) 80px; }
 
 /* Огромный заголовок: чёрная строка + серая строка */
-.hero { padding: 8px 0 56px; }
-.big { margin: 0; font-weight: 500; font-size: clamp(44px, 8.2vw, 150px); line-height: 0.98; letter-spacing: -0.035em; }
+.hero { padding: 0 0 56px; }
+.big { margin: calc(2px - 0.1em) 0 0; font-weight: 500; font-size: clamp(44px, 8.2vw, 150px); line-height: 0.98; letter-spacing: -0.035em; }
 .big span { display: block; }
 .big .grey { color: var(--light); }
 
