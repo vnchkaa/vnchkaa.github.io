@@ -5,12 +5,12 @@ title: Публикации
 ## Интервью со мной
 
 syg.ma: [Частное свидетельство как документ эпохи](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Перевод интервью из словацкого журнала kød)
-Крапива: [Слова и действия проекта «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (Интервью о проектах петербургской театральной компании)
+Крапива: [Слова и действия проекта «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (О проектах петербургской театральной компании)
 Бумага: [Как проводить независимый театральный фестиваль](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (Кураторы «Хрупкого» — о горизонтальных связях и эмиграции)
 Пространство: [Сила тайны](https://telegra.ph/SILA-TAJNY-04-08) (Интервью о театральном фестивале «Хрупкий»)
 Искусство кино: [Интервью о фестивале «Хрупкий» в печатном журнале «Искусство кино»](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Пространство: [Сайт-специфик театр в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (Как прошел первый фестиваль «Место — Действие»)
-Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О реэнактменте — серии реконструкций перформансов прошлого в проекте «Необъяснимо прекрасно»)
+Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О реконструкциях перформансов прошлого в проекте «Необъяснимо прекрасно»)
 Пространство: [Интервью о мастер-классах по реконструкции перформансов прошлого](https://telegra.ph/Flyuksus-06-17)
 syg.ma: [Интервью со мной о спектакле «Ракеты» в Центре им. Мейерхольда](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem)
 Артузел: [Другое интервью о создании спектакля «Ракеты» в Центре им. Мейерхольда](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove)

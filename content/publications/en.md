@@ -5,12 +5,12 @@ title: Publications
 ## Interviews with me
 
 syg.ma: [Private testimony as a document of its time](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Translation of an interview from the Slovak magazine kød)
-Krapiva: [Words and actions of the Perfobufet project](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (Interview about the projects of the St Petersburg theatre company)
+Krapiva: [Words and actions of the Perfobufet project](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (On the projects of the St Petersburg theatre company)
 Bumaga: [How to run an independent theatre festival](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (The curators of “Fragile” on horizontal ties and emigration)
 Prostranstvo: [The power of secrecy](https://telegra.ph/SILA-TAJNY-04-08) (Interview about the theatre festival “Fragile”)
 Iskusstvo Kino: [Interview about the “Fragile” festival in the print magazine Iskusstvo Kino](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Prostranstvo: [Site-specific theatre in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (How the first “Place — Action” festival went)
-Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On reenactment — a series of reconstructions of past performances in the project “Inexplicably Beautiful”)
+Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On reconstructions of past performances in the project “Inexplicably Beautiful”)
 Prostranstvo: [Interview about workshops on reconstructing past performances](https://telegra.ph/Flyuksus-06-17)
 syg.ma: [Interview with me about the performance “Rockets” at the Meyerhold Center](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem)
 Artuzel: [Another interview about making the performance “Rockets” at the Meyerhold Center](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove)
