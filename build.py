@@ -381,7 +381,7 @@ def publications_body(md):
                 note = note.strip().strip("()")
                 rows += (f'<a class="row" href="{esc(url)}" target="_blank" rel="noopener">'
                          f'<span class="c-years">{esc(src)}</span><span class="c-main"><span class="r-title">{esc(name)}</span>'
-                         + (f'<span class="r-sub">{esc(note)}</span>' if note else "") + '</span></a>')
+                         + (f'<span class="r-sub">{"<br>".join(esc(x) for x in note.split(" // "))}</span>' if note else "") + '</span></a>')
             else:
                 rows += f'<div class="row"><span class="c-years"></span><span class="c-main">{inline(line)}</span></div>'
         html_out += table(esc(title), rows)

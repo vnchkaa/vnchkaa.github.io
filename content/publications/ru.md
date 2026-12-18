@@ -30,9 +30,9 @@ syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-
 
 ## Мои подкасты
 
-[Медлячок](https://podcast.ru/1609638812/info) — более 600 000 прослушиваний, [топ-100 самых прослушиваемых подкастов 2023](https://music.yandex.ru/non-music/editorial/album/top100_allpodcasts), [топ-55 подкастов по версии Афиши](https://daily.afisha.ru/culture/26436-55-luchshih-podkastov-vybor-afishi-daily/)
-[Против театра](https://podcast.ru/1473455023) — более 40 000 прослушиваний, [топ подкастов о театре по версии МТС Live](https://live.mts.ru/lifestyle/article/5-russkih-podkastov-o-sovremennom-teatre), [топ-20 подкастов о культуре по версии МИФа](https://blog.mann-ivanov-ferber.ru/2020/07/14/22-podkasta-o-kulture-pro-kino-teatr-iskusstvo-i-literaturu/), [топ-5 подкастов о театре по версии Афиши](https://www.afisha.ru/article/5-uvlekatelnyh-podkastov-o-teatre/), [топ-8 подкастов о театре по версии Таймаута](https://www.timeout.ru/feature/8-klassnyh-internet-resursov-o-teatre-i-opere)
-[Только наш](https://podcast.ru/1590815616) — более 5 000 прослушиваний
+2022–2023: [Медлячок](https://podcast.ru/1609638812/info) (Подкаст о медленных танцах в детских лагерях // Один выпуск — одна история, рассказанная слушателем)
+2019–2022: [Против театра](https://podcast.ru/1473455023) (Подкаст о современном театре, которого нет)
+2021: [Только наш](https://podcast.ru/1590815616) (О неизученной фигуре советского режиссера и педагога З. Я. Корогодского)
 
 ## Мои статьи и публикации (избранные)
 

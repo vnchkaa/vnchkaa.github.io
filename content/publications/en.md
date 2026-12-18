@@ -30,9 +30,9 @@ Garage Museum: [After the performance](https://garagemca.org/event/ilmira-boloty
 
 ## My podcasts
 
-[Medlyachok](https://podcast.ru/1609638812/info) — over 600,000 listens, [Yandex top 100 most-listened podcasts of 2023](https://music.yandex.ru/non-music/editorial/album/top100_allpodcasts), [Afisha’s top 55 podcasts](https://daily.afisha.ru/culture/26436-55-luchshih-podkastov-vybor-afishi-daily/)
-[Against Theatre](https://podcast.ru/1473455023) — over 40,000 listens, [MTS Live’s top theatre podcasts](https://live.mts.ru/lifestyle/article/5-russkih-podkastov-o-sovremennom-teatre), [MIF’s top 20 culture podcasts](https://blog.mann-ivanov-ferber.ru/2020/07/14/22-podkasta-o-kulture-pro-kino-teatr-iskusstvo-i-literaturu/), [Afisha’s top 5 theatre podcasts](https://www.afisha.ru/article/5-uvlekatelnyh-podkastov-o-teatre/), [Time Out’s top 8 theatre resources](https://www.timeout.ru/feature/8-klassnyh-internet-resursov-o-teatre-i-opere)
-[Only Ours](https://podcast.ru/1590815616) — over 5,000 listens
+2022–2023: [Medlyachok](https://podcast.ru/1609638812/info) (A podcast about slow dances at children’s camps // One episode, one story told by a listener)
+2019–2022: [Against Theatre](https://podcast.ru/1473455023) (A podcast about contemporary theatre that doesn’t exist)
+2021: [Only Ours](https://podcast.ru/1590815616) (On the unexplored figure of Soviet director and teacher Z. Ya. Korogodsky)
 
 ## My articles and publications (selected)
 
