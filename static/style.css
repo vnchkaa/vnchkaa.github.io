@@ -105,3 +105,13 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
 .home .h-name { visibility: hidden; }
 .links .sep { margin: 0 0.5em; color: var(--grey); }
 .footnote { color: var(--grey); font-size: 14px; line-height: 1.35; max-width: 26em; margin-top: 24px !important; }
+
+/* Разделы на главной */
+html { scroll-behavior: smooth; }
+.cat { scroll-margin-top: 64px; margin-top: 40px; }
+.sec-h { margin: 0 0 32px; font-weight: 500; font-size: clamp(34px, 4.6vw, 84px); line-height: 1; letter-spacing: -0.03em; }
+.cv-tables { margin-top: 120px; }
+@media (max-width: 860px) {
+  .cat { scroll-margin-top: 84px; }
+  .cv-tables { margin-top: 72px; }
+}
