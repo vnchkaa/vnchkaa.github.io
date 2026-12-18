@@ -3,6 +3,7 @@ title: Fight & Dance
 years: 2019
 type: author
 cover: 01.jpg
+subtitle: A performance
 ---
 
 Dance critic Anna Kozonina on the [Strange Dances](https://t.me/theoryrotator/515) channel:

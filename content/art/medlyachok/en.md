@@ -3,6 +3,7 @@ title: Medlyachok
 years: 2022–2023
 type: author
 cover: 01.jpg
+subtitle: A podcast about slow dances at children’s camps
 ---
 
 A podcast about slow dances at children’s summer camps. One episode — one story told by a listener. More than 500,000 plays!

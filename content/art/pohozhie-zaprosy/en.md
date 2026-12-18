@@ -3,6 +3,7 @@ title: Related Searches
 years: 2021
 type: author
 cover: 01.jpg
+subtitle: A performance for the 40th anniversary of the rock opera “Juno and Avos”
 ---
 
 The performance took place at Kazansky railway station (Moscow) as part of the exhibition *Playing Cities*, organised by the Voznesensky Centre for the 40th anniversary of the rock opera *Juno and Avos*.

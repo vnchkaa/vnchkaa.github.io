@@ -3,6 +3,7 @@ title: Perfobufet
 years: 2019–21
 type: author
 cover: 01.jpg
+subtitle: A theatre company
 ---
 
 Our theatre company was oriented towards creativity in the broadest possible sense: besides performances and shows, we made walks and parties, laboratories and actions, lectures and challenges. Using the process of making art, we tried to understand how to make art, so Perfobufet is an experiment on ourselves and on the culture that formed around us.

@@ -3,6 +3,7 @@ title: Inexplicably Wonderful
 years: 2021
 type: author
 cover: 01.jpg
+subtitle: A series of restaged performances of the past
 ---
 
 The project was made for the main programme of the Access Point festival in 2021.

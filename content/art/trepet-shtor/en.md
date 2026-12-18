@@ -3,6 +3,7 @@ title: Trembling Drapes
 years: 2020
 type: author
 cover: 01.jpg
+subtitle: A performance for one spectator, delivered to your home
 ---
 
 A performance by the Perfobufet theatre company with contactless home delivery.

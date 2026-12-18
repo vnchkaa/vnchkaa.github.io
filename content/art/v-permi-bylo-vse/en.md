@@ -3,6 +3,7 @@ title: Everything Happened in Perm
 years: 2021
 type: author
 cover: 01.jpg
+subtitle: A performative lecture at Perm airport
 ---
 
 A performative lecture that the audience listens to synchronously on headphones while walking around Bolshoye Savino airport (Perm). It tells a non-existent, utopian history of theatre in Russia and Perm, and the airport itself becomes the key space of the narrative.

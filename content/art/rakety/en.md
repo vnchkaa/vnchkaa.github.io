@@ -1,8 +1,9 @@
 ---
 title: Rockets
-years: 2020–22
+years: 2020–2022
 type: author
 cover: 01.jpg
+subtitle: A construction-kit performance that changes from show to show and never repeats
 ---
 
 A construction-kit performance about the connection of everything with everything, which changes from show to show and never repeats. Its structure is based on an algorithm written in JavaScript: for each show it changes the order of the performance’s elements, keeping only 70% of the staged material. At the same time, the stage focus of *Rockets* is bringing theatre and performance — their tools and methods — together in one work.

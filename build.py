@@ -202,6 +202,7 @@ def load_projects():
                 img_base = f"/media/{cat}/{folder.name}/"
                 d = structure(body, img_base)
                 d["title"] = meta.get("title") or folder.name
+                d["subtitle"] = meta.get("subtitle", "")
                 p[lang] = d
                 p.setdefault("years", meta.get("years", ""))
                 p.setdefault("sub", TYPE_WORDS.get(meta.get("type", "").lower()))
@@ -342,7 +343,7 @@ def cat_lists(lang, cat, projects, special):
                 f'<a class="row" href="{prefix(lang)}{cat}/{p["slug"]}/">'
                 f'<span class="c-years">{esc(p["years"])}</span>'
                 f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
-                f'<span class="r-sub">{esc(first_sentence(p[lang]["lead"]))}</span></span></a>'
+                f'<span class="r-sub">{esc(p[lang]["subtitle"] or first_sentence(p[lang]["lead"]))}</span></span></a>'
                 for p in group))
     return f'<section class="cat" id="{cat}">{lists}</section>'
 
