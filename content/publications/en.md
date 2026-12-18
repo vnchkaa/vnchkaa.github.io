@@ -10,7 +10,7 @@ Bumaga: [How to run an independent theatre festival](https://paperpaper.io/kak-p
 Prostranstvo: [The power of secrecy](https://telegra.ph/SILA-TAJNY-04-08) (Interview about the theatre festival “Fragile”)
 Iskusstvo Kino: [Interview about the “Fragile” festival in the print magazine Iskusstvo Kino](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Prostranstvo: [Site-specific theatre in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (How the first “Place — Action” festival went)
-Afisha: [Interview about “Inexplicably Beautiful”, a series of reconstructions of past performances](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/)
+Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On reenactment — a series of reconstructions of past performances in the project “Inexplicably Beautiful”)
 Prostranstvo: [Interview about workshops on reconstructing past performances](https://telegra.ph/Flyuksus-06-17)
 syg.ma: [Interview with me about the performance “Rockets” at the Meyerhold Center](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem)
 Artuzel: [Another interview about making the performance “Rockets” at the Meyerhold Center](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove)
