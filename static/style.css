@@ -129,3 +129,20 @@ div.row a:hover { text-decoration-thickness: 2px; }
 .to-top a:hover { background-size: 100% 2px; }
 .to-top .arrow { display: inline-block; width: 0.6em; height: 0.7em; vertical-align: 0; }
 .hero-section { padding-top: 14px; }
+.site-footer { align-items: start; }
+.site-footer > a, .f-social { grid-column: 2; grid-row: 1; }
+.site-footer > a { justify-self: start; }
+.f-social { justify-self: end; text-align: right; }
+.f-social p { margin: 0; }
+.f-links .sep { margin: 0 0.5em; color: var(--grey); }
+.f-links a:hover, .site-footer > a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.f-note { color: var(--grey); font-size: 14px; line-height: 1.35; max-width: 30em; margin: 10px 0 0 auto !important; }
+@media (max-width: 1259px) and (min-width: 861px) {
+  .f-social { grid-row: 2; justify-self: start; text-align: left; }
+  .f-note { margin-left: 0 !important; }
+}
+@media (max-width: 860px) {
+  .site-footer > a, .f-social { grid-column: 1; grid-row: auto; }
+  .f-social { justify-self: start; text-align: left; }
+  .f-note { margin-left: 0 !important; }
+}
