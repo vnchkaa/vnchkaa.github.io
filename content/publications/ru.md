@@ -6,7 +6,7 @@ title: Публикации
 
 syg.ma: [Частное свидетельство как документ эпохи](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Перевод интервью из словацкого журнала kød)
 Бумага: [Как проводить независимый театральный фестиваль](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (Кураторы «Хрупкого» о горизонтальных связях и эмиграции)
-Пространство: [Сила тайны](https://telegra.ph/SILA-TAJNY-04-08) (Как устроен фестиваль «Хрупкий»)
+Пространство: [Сила тайны](https://telegra.ph/SILA-TAJNY-04-08) (Эффекты и принципы тайного фестиваля, институционализация и мечты)
 Искусство кино: [Интервью о фестивале «Хрупкий» в печатном журнале «Искусство кино»](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Пространство: [Сайт-специфик театр в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (Как прошел первый фестиваль «Место — Действие»)
 syg.ma: [Ракеты и конфеты](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (Гид по спектаклю о связи всего со всем)
