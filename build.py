@@ -397,7 +397,7 @@ def bio_body(md):
 
 def to_top(lang):
     label = "Вернуться наверх" if lang == "ru" else "Back to top"
-    return f'<p class="to-top"><a href="#top">{label} ↑</a></p>'
+    return f'<p class="to-top"><a href="#top">{label}</a></p>'
 
 
 def redirect(to):
