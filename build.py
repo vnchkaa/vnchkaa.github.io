@@ -482,7 +482,7 @@ def build():
 
         # ---------- Проекты: все разделы на одной странице ----------
         sections = "".join(cat_lists(lang, c, projects, special) for c in CATS)
-        body = f'<section class="hero"><h1 class="big"><span>{t["top"]["projects"]}</span></h1></section>{sections}'
+        body = f'<section class="hero hero-section"><h1 class="big"><span>{t["top"]["projects"]}</span></h1></section>{sections}'
         desc = "; ".join(t["cats"][c] for c in CATS)
         body += to_top(lang)
         write(f"{prefix(lang)}projects/", page(lang, "projects/", t["top"]["projects"], desc, body))
@@ -493,7 +493,7 @@ def build():
             meta, md = read_md(CONTENT / key / f"{lang}.md")
             title = meta.get("title") or t["top"][key]
             body, lead = render(md)
-            body = f'<section class="hero"><h1 class="big"><span>{esc(title)}</span></h1></section>{body}{to_top(lang)}'
+            body = f'<section class="hero hero-section"><h1 class="big"><span>{esc(title)}</span></h1></section>{body}{to_top(lang)}'
             write(f"{prefix(lang)}{key}/", page(lang, f"{key}/", title, plain(lead, 160) or (("Интервью, рецензии, подкасты, статьи и редактура — Ваня Демидкин" if lang == "ru" else "Interviews, reviews, podcasts, articles and editing — Vanya Demidkin")), body))
             urls.append(f"{prefix(lang)}{key}/")
         write(f"{prefix(lang)}education/texts/", redirect(f"{prefix(lang)}publications/"))
