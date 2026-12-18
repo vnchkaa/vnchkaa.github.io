@@ -5,8 +5,8 @@ title: Publications
 ## Interviews with me
 
 syg.ma: [Private testimony as a document of its time](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Translation of an interview from the Slovak magazine kød)
-Krapiva: [Interview about the independent projects of my theatre company “Perfobufet”](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet)
-Bumaga: [Interview about creating the independent theatre festival “Fragile”](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/)
+Krapiva: [Words and actions of the Perfobufet project](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (Interview about the projects of the St Petersburg theatre company)
+Bumaga: [The curators of the “Fragile” festival on horizontal ties and emigration](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/)
 Prostranstvo: [Interview about the work of the theatre festival “Fragile”](https://telegra.ph/SILA-TAJNY-04-08)
 Iskusstvo Kino: [Interview about the “Fragile” festival in the print magazine Iskusstvo Kino](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Prostranstvo: [Interview about how the festival “Place — Action” went in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28)

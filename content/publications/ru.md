@@ -5,8 +5,8 @@ title: Публикации
 ## Интервью со мной
 
 syg.ma: [Частное свидетельство как документ эпохи](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Перевод интервью из словацкого журнала kød)
-Крапива: [Интервью о независимых проектах моей театральной компании «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet)
-Бумага: [Интервью о создании независимого театрального фестиваля «Хрупкий»](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/)
+Крапива: [Слова и действия проекта «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (Интервью о проектах петербургской театральной компании)
+Бумага: [Кураторы фестиваля «Хрупкий» — о горизонтальных связях и эмиграции](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/)
 Пространство: [Интервью о деятельности театрального фестиваля «Хрупкий»](https://telegra.ph/SILA-TAJNY-04-08)
 Искусство кино: [Интервью о фестивале «Хрупкий» в печатном журнале «Искусство кино»](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Пространство: [Интервью о том, как прошел фестиваль «Место — Действие» в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28)
