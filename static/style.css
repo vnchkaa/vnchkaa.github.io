@@ -136,9 +136,10 @@ div.row a:hover { text-decoration-thickness: 2px; }
 .f-social p { margin: 0; }
 .f-links .sep { margin: 0 0.5em; color: var(--grey); }
 .f-links a:hover, .site-footer > a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
-.f-note { color: var(--grey); font-size: 14px; line-height: 1.35; max-width: 30em; margin: 10px 0 0 auto !important; }
+.f-note { color: var(--grey); font-size: 14px; line-height: 1.35; margin: 10px 0 0 auto !important; }
 @media (max-width: 860px) {
   .site-footer > a, .f-social { grid-column: 1; grid-row: auto; }
   .f-social { justify-self: start; text-align: left; }
   .f-note { margin-left: 0 !important; }
+  .f-br { display: none; }
 }

@@ -284,7 +284,7 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
   <a href="mailto:{site['email']}">{site['email']}</a>
   <div class="f-social">
     <p class="f-links"><a href="{site['instagram']}" rel="me" target="_blank">Instagram</a>{'*' if t['meta_note'] else ''}<span class="sep">|</span><a href="{site['telegram']}" rel="me" target="_blank">Telegram</a><span class="sep">|</span><a href="{site['youtube']}" rel="me" target="_blank">YouTube</a></p>
-    {('<p class="f-note">' + t['meta_note'] + '</p>') if t['meta_note'] else ''}
+    {('<p class="f-note">' + t['meta_note'].replace('Instagram, ', 'Instagram, <br class="f-br">') + '</p>') if t['meta_note'] else ''}
   </div>
 </footer>
 <script src="/static/lightbox.js?v={VER}" defer></script>
