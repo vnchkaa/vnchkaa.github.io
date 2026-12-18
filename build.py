@@ -19,7 +19,7 @@ OUT = ROOT / "docs"
 
 LANGS = ["ru", "en"]
 CATS = ["art", "curating", "education"]
-PAGES = ["lectures", "texts"]  # особые страницы в «Образовательной»
+PAGES = ["lectures"]  # особые страницы в «Образовательной»
 
 T = {
     "ru": {
@@ -28,7 +28,8 @@ T = {
                  "education": "Образовательная деятельность"},
         "nav": {"art": "Художественная", "curating": "Кураторская", "education": "Образовательная"},
         "sub": {"author": "Авторские проекты", "participant": "Участие", None: "Проекты"},
-        "other": "En", "more": "Лекции и тексты", "photos": "Фото",
+        "other": "En", "more": "Лекции", "photos": "Фото",
+        "top": {"projects": "Проекты", "publications": "Публикации", "bio": "Биография"},
         "meta_note": "*Компания Meta, которой принадлежит Instagram, признана экстремистской и запрещена в РФ.",
     },
     "en": {
@@ -37,7 +38,8 @@ T = {
                  "education": "Educational practice"},
         "nav": {"art": "Artistic", "curating": "Curatorial", "education": "Educational"},
         "sub": {"author": "Own projects", "participant": "Participation", None: "Projects"},
-        "other": "Ru", "more": "Lectures and texts", "photos": "Photos",
+        "other": "Ru", "more": "Lectures", "photos": "Photos",
+        "top": {"projects": "Projects", "publications": "Publications", "bio": "Biography"},
         "meta_note": "",
     },
 }
@@ -240,9 +242,10 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
     og_tags = (f'<meta property="og:image" content="{SITE_URL + image}">\n<meta name="twitter:card" content="summary_large_image">'
                if image else '<meta name="twitter:card" content="summary">')
     nav = ""
-    for c in CATS:
-        cur = ' aria-current="page"' if path.startswith(c + "/") else ""
-        nav += f'<a href="{prefix(lang)}{c}/"{cur}>{t["nav"][c]}</a>'
+    for key in ("projects", "publications", "bio"):
+        active = path.startswith(key + "/") or (key == "projects" and path.split("/")[0] in CATS)
+        cur = ' aria-current="page"' if active else ""
+        nav += f'<a href="{prefix(lang)}{key}/"{cur}>{t["top"][key]}</a>'
     cls = body_class or ("home" if path == "" else "")
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -320,6 +323,83 @@ def project_body(lang, cat, d, years, wide=False):
 """
 
 
+def cat_lists(lang, cat, projects, special):
+    t = T[lang]
+    items = [p for p in projects if p["category"] == cat and p.get(lang)]
+    groups = [("author", [p for p in items if p.get("sub") != "participant"]),
+              ("participant", [p for p in items if p.get("sub") == "participant"])] \
+        if cat == "art" else [(None, items)]
+    lists = ""
+    for sub, group in groups:
+        if group:
+            lists += table(t["sub"][sub], "".join(
+                f'<a class="row" href="{prefix(lang)}{cat}/{p["slug"]}/">'
+                f'<span class="c-years">{esc(p["years"])}</span>'
+                f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
+                f'<span class="r-sub">{esc(first_sentence(p[lang]["lead"]))}</span></span></a>'
+                for p in group))
+    if cat == "education":
+        lists += table(t["more"], "".join(
+            f'<a class="row" href="{prefix(lang)}education/{key}/"><span class="c-years"></span>'
+            f'<span class="c-main"><span class="r-title">{esc(special[key][lang]["title"])}</span>'
+            f'<span class="r-sub">{esc(first_sentence(special[key][lang]["lead"]))}</span></span></a>'
+            for key in PAGES))
+    return f'<section class="cat" id="{cat}"><h2 class="sec-h">{t["cats"][cat]}</h2>{lists}</section>'
+
+
+def split_sections(md):
+    intro, *parts = re.split(r"^##\s+", md, flags=re.M)
+    out = []
+    for part in parts:
+        title, _, rest = part.partition("\n")
+        out.append((title.strip(), rest.strip()))
+    return intro.strip(), out
+
+
+def publications_body(md):
+    """Строки вида «Издание: [Название](ссылка) (примечание)» → таблица."""
+    intro, parts = split_sections(md)
+    lead = md_html(intro, "/")
+    html_out = f'<section class="split"><div class="meta"></div><div class="lead">{lead}</div></section>'
+    for title, rest in parts:
+        rows = ""
+        for line in rest.splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            m = re.match(r"^(.*?):\s*\[(.+?)\]\((\S+?)\)\s*(.*)$", line)
+            if m:
+                src, name, url, note = m.groups()
+                note = note.strip().strip("()")
+                rows += (f'<a class="row" href="{esc(url)}" target="_blank" rel="noopener">'
+                         f'<span class="c-years">{esc(src)}</span><span class="c-main"><span class="r-title">{esc(name)}</span>'
+                         + (f'<span class="r-sub">{esc(note)}</span>' if note else "") + '</span></a>')
+            else:
+                rows += f'<div class="row"><span class="c-years"></span><span class="c-main">{md_html(line, "/")}</span></div>'
+        html_out += table(esc(title), rows)
+    return html_out, lead
+
+
+def bio_body(md):
+    """Разделы «## Название (годы)» → таблица: годы слева, текст справа."""
+    intro, parts = split_sections(md)
+    lead = md_html(intro, "/")
+    html_out = f'<section class="split"><div class="meta"></div><div class="lead">{lead}</div></section>'
+    for title, rest in parts:
+        m = re.match(r"^(.*?)\s*\(([^()]*\d[^()]*)\)$", title)
+        name, years = (m.group(1), m.group(2)) if m else (title, "")
+        html_out += table(esc(name), f'<div class="row bio-row"><span class="c-years">{esc(years)}</span>'
+                                     f'<div class="c-main prose-text">{md_html(rest, "/")}</div></div>')
+    return html_out, lead
+
+
+def redirect(to):
+    return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+            f'<link rel="canonical" href="{SITE_URL}{to.split("#")[0]}">'
+            f'<meta http-equiv="refresh" content="0; url={to}"><script>location.replace("{to}")</script></head>'
+            f'<body><a href="{to}">{to}</a></body></html>')
+
+
 def build():
     projects = load_projects()
     if OUT.exists():
@@ -391,37 +471,32 @@ def build():
         write(prefix(lang), page(lang, "", t["name"], plain(bio, 160), body, extra_head=ld))
         urls.append(prefix(lang))
 
-        # ---------- Разделы и проекты ----------
+        # ---------- Проекты: все разделы на одной странице ----------
+        sections = "".join(cat_lists(lang, c, projects, special) for c in CATS)
+        body = f'<section class="hero"><h1 class="big"><span>{t["top"]["projects"]}</span></h1></section>{sections}'
+        desc = "; ".join(t["cats"][c] for c in CATS)
+        write(f"{prefix(lang)}projects/", page(lang, "projects/", t["top"]["projects"], desc, body))
+        urls.append(f"{prefix(lang)}projects/")
+
+        # ---------- Публикации и биография ----------
+        for key, render in (("publications", publications_body), ("bio", bio_body)):
+            meta, md = read_md(CONTENT / key / f"{lang}.md")
+            title = meta.get("title") or t["top"][key]
+            body, lead = render(md)
+            body = f'<section class="hero"><h1 class="big"><span>{esc(title)}</span></h1></section>{body}'
+            write(f"{prefix(lang)}{key}/", page(lang, f"{key}/", title, plain(lead, 160), body))
+            urls.append(f"{prefix(lang)}{key}/")
+        write(f"{prefix(lang)}education/texts/", redirect(f"{prefix(lang)}publications/"))
+
         for cat in CATS:
             items = [p for p in projects if p["category"] == cat and p.get(lang)]
-            groups = [("author", [p for p in items if p.get("sub") != "participant"]),
-                      ("participant", [p for p in items if p.get("sub") == "participant"])] \
-                if cat == "art" else [(None, items)]
-            lists = ""
-            for sub, group in groups:
-                if group:
-                    lists += table(t["sub"][sub], "".join(
-                        f'<a class="row" href="{prefix(lang)}{cat}/{p["slug"]}/">'
-                        f'<span class="c-years">{esc(p["years"])}</span>'
-                        f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
-                        f'<span class="r-sub">{esc(first_sentence(p[lang]["lead"]))}</span></span></a>'
-                        for p in group))
-            if cat == "education":
-                lists += table(t["more"], "".join(
-                    f'<a class="row" href="{prefix(lang)}education/{key}/"><span class="c-years"></span>'
-                    f'<span class="c-main"><span class="r-title">{esc(special[key][lang]["title"])}</span>'
-                    f'<span class="r-sub">{esc(first_sentence(special[key][lang]["lead"]))}</span></span></a>'
-                    for key in PAGES))
-            body = f'<section class="hero"><h1 class="big"><span>{t["cats"][cat]}</span></h1></section>{lists}'
-            desc = f'{t["cats"][cat]}: ' + ", ".join(p[lang]["title"] for p in items[:10])
-            write(f"{prefix(lang)}{cat}/", page(lang, f"{cat}/", t["cats"][cat], desc, body))
-            urls.append(f"{prefix(lang)}{cat}/")
-
+            # старый адрес раздела ведёт на нужное место страницы «Проекты»
+            write(f"{prefix(lang)}{cat}/", redirect(f"{prefix(lang)}projects/#{cat}"))
             for p in items:
                 d = p[lang]
                 path = f"{cat}/{p['slug']}/"
                 other = "en" if lang == "ru" else "ru"
-                alt = path if p.get(other) else f"{cat}/"
+                alt = path if p.get(other) else "projects/"
                 write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]),
                                                     project_body(lang, cat, d, p["years"]),
                                                     image=p.get("cover"), alt_path=alt))

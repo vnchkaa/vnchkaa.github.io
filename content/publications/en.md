@@ -1,6 +1,5 @@
 ---
-title: Texts
-type: страница
+title: Publications
 ---
 
 Studying art and technology is part of my practice, expressed among other things in texts: interviews, articles, reviews and guides in specialist and city media. I also run the Telegram channel [pishi performens](https://t.me/pshperform) (“write performance”) on these topics. Most texts are in Russian.

@@ -1,6 +1,5 @@
 ---
-title: Тексты
-type: страница
+title: Публикации
 ---
 
 Изучение искусства и технологий — часть моей практики. В частности, она выражена в текстах: интервью, статьях, рецензиях и гидах в профильных и городских изданиях. Кроме того, я веду телеграм-канал “[пиши перформенс](https://t.me/pshperform)”, где рассказываю об этих темах.
@@ -52,7 +51,7 @@ syg.ma: [Ракеты и конфеты: гид по спектаклю о св�
 
 Крапива: [Слова и действия проекта “Перфобуфет”](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet)
 
-ПТЖ: “[Это позиция незнания, но мне кажется, что только так сегодня и возможно существовать](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/)”
+ПТЖ: [“Это позиция незнания, но мне кажется, что только так сегодня и возможно существовать”](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/)
 
 Пространство: [В состоянии “Хрупкого”](https://telegra.ph/SILA-TAJNY-04-08)
 Пространство: [Сайт-специфик Бишкека: каким был фестиваль “Место Действие”](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28)
