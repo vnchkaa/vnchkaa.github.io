@@ -267,7 +267,7 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="{'ru_RU' if lang == 'ru' else 'en_US'}">
 {og_tags}
-<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/static/favicon.svg?v={VER}" type="image/svg+xml">
 <link rel="stylesheet" href="/static/style.css?v={VER}">
 {extra_head}
 </head>
