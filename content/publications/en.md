@@ -6,10 +6,10 @@ title: Publications
 
 syg.ma: [Private testimony as a document of its time](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Translation of an interview from the Slovak magazine kød)
 Bumaga: [How to run an independent theatre festival](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (The curators of “Fragile” on horizontal ties and emigration)
-Prostranstvo: [The power of secrecy](https://telegra.ph/SILA-TAJNY-04-08) (Interview about the theatre festival “Fragile”)
+Prostranstvo: [The power of secrecy](https://telegra.ph/SILA-TAJNY-04-08) (How the “Fragile” festival works)
 Iskusstvo Kino: [Interview about the “Fragile” festival in the print magazine Iskusstvo Kino](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Prostranstvo: [Site-specific theatre in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (How the first “Place — Action” festival went)
-syg.ma: [Rockets and sweets: a guide to a performance about how everything is connected](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (Interview with the team of the performance at the Meyerhold Center)
+syg.ma: [Rockets and sweets](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (A guide to a performance about how everything is connected)
 Artuzel: [How to make a performance from three plays based on an algorithm](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (On the performance “Rockets Take Off and Crash, Scatter in the Air”)
 Bumaga: [“To avoid dancing with boys, Masha became a wolf”](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (On making a podcast about slow dances at summer camps)
 Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On reconstructions of past performances in the project “Inexplicably Beautiful”)

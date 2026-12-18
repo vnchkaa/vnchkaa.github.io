@@ -5,11 +5,11 @@ title: Публикации
 ## Интервью со мной
 
 syg.ma: [Частное свидетельство как документ эпохи](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Перевод интервью из словацкого журнала kød)
-Бумага: [Как проводить независимый театральный фестиваль](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (Кураторы «Хрупкого» — о горизонтальных связях и эмиграции)
-Пространство: [Сила тайны](https://telegra.ph/SILA-TAJNY-04-08) (Интервью о театральном фестивале «Хрупкий»)
+Бумага: [Как проводить независимый театральный фестиваль](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (Кураторы «Хрупкого» о горизонтальных связях и эмиграции)
+Пространство: [Сила тайны](https://telegra.ph/SILA-TAJNY-04-08) (Как устроен фестиваль «Хрупкий»)
 Искусство кино: [Интервью о фестивале «Хрупкий» в печатном журнале «Искусство кино»](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Пространство: [Сайт-специфик театр в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (Как прошел первый фестиваль «Место — Действие»)
-syg.ma: [Ракеты и конфеты: гид по спектаклю о связи всего со всем](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (Интервью с командой спектакля в Центре им. Мейерхольда)
+syg.ma: [Ракеты и конфеты](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (Гид по спектаклю о связи всего со всем)
 Артузел: [Как создать спектакль из трех пьес на основе алгоритма](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (О спектакле «Ракеты взлетают и разбиваются рассыпаются в воздухе»)
 Бумага: [«Чтобы не танцевать с мальчиками, Маша стала волком»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (О создании подкаста про медленные танцы в летних лагерях)
 Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О реконструкциях перформансов прошлого в проекте «Необъяснимо прекрасно»)
