@@ -143,3 +143,5 @@ div.row a:hover { text-decoration-thickness: 2px; }
   .f-note { margin-left: 0 !important; }
   .f-br { display: none; }
 }
+.links a { text-decoration: none !important; }
+.links a:hover { text-decoration: underline !important; text-decoration-thickness: 2px !important; }
