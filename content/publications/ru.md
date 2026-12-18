@@ -14,7 +14,7 @@ syg.ma: [Ракеты и конфеты: гид по спектаклю о св�
 Бумага: [«Чтобы не танцевать с мальчиками, Маша стала волком»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (О создании подкаста про медленные танцы в летних лагерях)
 Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О реконструкциях перформансов прошлого в проекте «Необъяснимо прекрасно»)
 Пространство: [Флюксус](https://telegra.ph/Flyuksus-06-17) (О воркшопе по реконструкции перформансов прошлого)
-ПТЖ: [«Это позиция незнания»](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (Программное интервью в «Петербургском театральном журнале»)
+ПТЖ: [«Это позиция незнания»](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (О кураторстве и исследовательских проектах)
 Крапива: [Слова и действия проекта «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (О проектах петербургской театральной компании)
 syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (О принципах поиска финансирования на проекты)
 
