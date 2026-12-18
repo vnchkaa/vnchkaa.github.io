@@ -7,6 +7,7 @@ title: Publications
 syg.ma: [Private testimony as a document of its time](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Translation of an interview from the Slovak magazine kød)
 Bumaga: [How to run an independent theatre festival](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (The curators of “Fragile” on horizontal ties and emigration)
 Prostranstvo: [The power of secrecy](https://telegra.ph/SILA-TAJNY-04-08) (The effects and principles of the secret festival “Fragile”)
+syg.ma: [Community or cult? Experiences of theatre organisations](https://syg.ma/@vnchkaa/komyuniti-ili-sekta-opyty-teatralnyh-organizaciy) (On the distribution of power, guidelines for work and Russian theatre today)
 Iskusstvo Kino: [Interview about the “Fragile” festival in the print magazine Iskusstvo Kino](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Prostranstvo: [Site-specific theatre in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (The experience of the first “Place — Action” festival)
 syg.ma: [Rockets and sweets](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (A guide to a performance about how everything is connected)
