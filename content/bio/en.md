@@ -2,8 +2,6 @@
 title: About me
 ---
 
-Vanya Demidkin (b. 1998, St Petersburg) is an artist and curator working with theatre and performance. He makes festivals, laboratories and digital projects, takes part in performances as an author and performer, lectures and writes. His focus is the social and political impact on art and participatory projects that involve different communities.
-
 ## Study and first residencies (2016–2019)
 
 In 2016–2020 he studied for a BA in Literature at the joint programme of Bard College (USA) and St Petersburg State University. During these years he took part in his first residencies: Youth for Peace by the OWEN academy in Kharkiv (2017), the Write in Armenia writers’ residency in Dilijan (2018) and the PIE programme at Bard College in New York (2018).

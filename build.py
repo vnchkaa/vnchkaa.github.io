@@ -392,7 +392,7 @@ def bio_body(md):
     """Разделы «## Название (годы)» → таблица: годы слева, текст справа."""
     intro, parts = split_sections(md)
     lead = md_html(intro, "/")
-    html_out = f'<section class="split"><div class="meta"></div><div class="lead">{lead}</div></section>'
+    html_out = f'<section class="split"><div class="meta"></div><div class="lead">{lead}</div></section>' if intro.strip() else ""
     for title, rest in parts:
         m = re.match(r"^(.*?)\s*\(([^()]*\d[^()]*)\)$", title)
         name, years = (m.group(1), m.group(2)) if m else (title, "")
@@ -500,7 +500,10 @@ def build():
             title = meta.get("title") or t["top"][key]
             body, lead = render(md)
             body = f'<section class="hero hero-section"><h1 class="big"><span>{esc(title)}</span></h1></section>{body}{to_top(lang)}'
-            write(f"{prefix(lang)}{key}/", page(lang, f"{key}/", title, plain(lead, 160) or (("Интервью, рецензии, подкасты, статьи и редактура — Ваня Демидкин" if lang == "ru" else "Interviews, reviews, podcasts, articles and editing — Vanya Demidkin")), body))
+            write(f"{prefix(lang)}{key}/", page(lang, f"{key}/", title, plain(lead, 160) or {("publications", "ru"): "Интервью, рецензии, подкасты, статьи и редактура — Ваня Демидкин",
+                 ("publications", "en"): "Interviews, reviews, podcasts, articles and editing — Vanya Demidkin",
+                 ("bio", "ru"): "Биография Вани Демидкина — художника и куратора, работающего с театром и перформансом",
+                 ("bio", "en"): "Biography of Vanya Demidkin, an artist and curator working with theatre and performance"}[(key, lang)], body))
             urls.append(f"{prefix(lang)}{key}/")
         write(f"{prefix(lang)}education/texts/", redirect(f"{prefix(lang)}publications/"))
 
