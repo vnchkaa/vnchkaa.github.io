@@ -14,7 +14,7 @@ Artuzel: [How to make a performance from three plays based on an algorithm](http
 Bumaga: [“To avoid dancing with boys, Masha became a wolf”](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (On making a podcast about slow dances at summer camps)
 Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On reconstructions of past performances in the project “Inexplicably Beautiful”)
 Prostranstvo: [Fluxus](https://telegra.ph/Flyuksus-06-17) (On a workshop on reconstructing past performances)
-Petersburg Theatre Journal: [“It’s a position of not-knowing, but it seems to me that this is the only way to exist today”](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (A programmatic interview in the Petersburg Theatre Journal)
+Petersburg Theatre Journal: [“It’s a position of not-knowing”](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (A programmatic interview in the Petersburg Theatre Journal)
 Krapiva: [Words and actions of the Perfobufet project](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (On the projects of the St Petersburg theatre company)
 syg.ma: [Guide: how to win a grant](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (On the principles of finding funding for projects)
 
