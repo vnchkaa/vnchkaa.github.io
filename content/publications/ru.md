@@ -13,7 +13,7 @@ syg.ma: [Ракеты и конфеты](https://syg.ma/@eugenia-ouliankina/raki
 Артузел: [Как создать спектакль из трех пьес на основе алгоритма](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (Команда «Ракет» о процессе работы над проектом)
 Бумага: [«Чтобы не танцевать с мальчиками, Маша стала волком»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (Подкаст о медленных танцах в детских лагерях)
 Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (Что нужно знать о проекте «Необъяснимо прекрасно»)
-Пространство: [Флюксус](https://telegra.ph/Flyuksus-06-17) (Зачем реконструировать перформансы прошлого сегодня)
+Пространство: [Флюксус сегодня](https://telegra.ph/Flyuksus-06-17) (Зачем реконструировать перформансы прошлого)
 ПТЖ: [«Это позиция незнания»](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (Программное интервью о кураторстве и исследовании театра)
 Крапива: [Слова и действия «Перфобуфета»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (О проектах петербургской театральной компании)
 syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (Поиск финансирования на проекты)

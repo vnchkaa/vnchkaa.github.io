@@ -13,7 +13,7 @@ syg.ma: [Rockets and sweets](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfie
 Artuzel: [How to make a performance from three plays based on an algorithm](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (The “Rockets” team on the process of working on the project)
 Bumaga: [“To avoid dancing with boys, Masha became a wolf”](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (A podcast about slow dances at children’s camps)
 Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (What you need to know about the project “Inexplicably Beautiful”)
-Prostranstvo: [Fluxus](https://telegra.ph/Flyuksus-06-17) (Why reconstruct performances of the past today)
+Prostranstvo: [Fluxus today](https://telegra.ph/Flyuksus-06-17) (Why reconstruct performances of the past)
 Petersburg Theatre Journal: [“It’s a position of not-knowing”](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (A programmatic interview on curating and theatre research)
 Krapiva: [The words and actions of Perfobufet](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (On the projects of the St Petersburg theatre company)
 syg.ma: [Guide: how to win a grant](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (Finding funding for projects)
