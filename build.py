@@ -242,7 +242,7 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
     nav = ""
     for c in CATS:
         cur = ' aria-current="page"' if path.startswith(c + "/") else ""
-        nav += f'<a href="{prefix(lang)}#{c}"{cur}>{t["nav"][c]}</a>'
+        nav += f'<a href="{prefix(lang)}{c}/"{cur}>{t["nav"][c]}</a>'
     cls = body_class or ("home" if path == "" else "")
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -320,37 +320,6 @@ def project_body(lang, cat, d, years, wide=False):
 """
 
 
-def cat_lists(lang, cat, projects, special):
-    t = T[lang]
-    items = [p for p in projects if p["category"] == cat and p.get(lang)]
-    groups = [("author", [p for p in items if p.get("sub") != "participant"]),
-              ("participant", [p for p in items if p.get("sub") == "participant"])] \
-        if cat == "art" else [(None, items)]
-    lists = ""
-    for sub, group in groups:
-        if group:
-            lists += table(t["sub"][sub], "".join(
-                f'<a class="row" href="{prefix(lang)}{cat}/{p["slug"]}/">'
-                f'<span class="c-years">{esc(p["years"])}</span>'
-                f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
-                f'<span class="r-sub">{esc(first_sentence(p[lang]["lead"]))}</span></span></a>'
-                for p in group))
-    if cat == "education":
-        lists += table(t["more"], "".join(
-            f'<a class="row" href="{prefix(lang)}education/{key}/"><span class="c-years"></span>'
-            f'<span class="c-main"><span class="r-title">{esc(special[key][lang]["title"])}</span>'
-            f'<span class="r-sub">{esc(first_sentence(special[key][lang]["lead"]))}</span></span></a>'
-            for key in PAGES))
-    return f'<section class="cat" id="{cat}"><h2 class="sec-h">{t["cats"][cat]}</h2>{lists}</section>'
-
-
-def redirect(to):
-    return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">'
-            f'<link rel="canonical" href="{SITE_URL}{to.split("#")[0]}">'
-            f'<meta http-equiv="refresh" content="0; url={to}"><script>location.replace("{to}")</script></head>'
-            f'<body><a href="{to}">{to}</a></body></html>')
-
-
 def build():
     projects = load_projects()
     if OUT.exists():
@@ -410,8 +379,7 @@ def build():
   </div>
   <div class="lead">{bio}</div>
 </section>
-{"".join(cat_lists(lang, c, projects, special) for c in CATS)}
-<div class="cv-tables">{cv}</div>
+{cv}
 """
         person = {
             "@context": "https://schema.org", "@type": "Person", "name": t["name"],
@@ -423,16 +391,37 @@ def build():
         write(prefix(lang), page(lang, "", t["name"], plain(bio, 160), body, extra_head=ld))
         urls.append(prefix(lang))
 
-        # ---------- Проекты ----------
+        # ---------- Разделы и проекты ----------
         for cat in CATS:
             items = [p for p in projects if p["category"] == cat and p.get(lang)]
-            # старый адрес раздела ведёт на нужное место главной
-            write(f"{prefix(lang)}{cat}/", redirect(f"{prefix(lang)}#{cat}"))
+            groups = [("author", [p for p in items if p.get("sub") != "participant"]),
+                      ("participant", [p for p in items if p.get("sub") == "participant"])] \
+                if cat == "art" else [(None, items)]
+            lists = ""
+            for sub, group in groups:
+                if group:
+                    lists += table(t["sub"][sub], "".join(
+                        f'<a class="row" href="{prefix(lang)}{cat}/{p["slug"]}/">'
+                        f'<span class="c-years">{esc(p["years"])}</span>'
+                        f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
+                        f'<span class="r-sub">{esc(first_sentence(p[lang]["lead"]))}</span></span></a>'
+                        for p in group))
+            if cat == "education":
+                lists += table(t["more"], "".join(
+                    f'<a class="row" href="{prefix(lang)}education/{key}/"><span class="c-years"></span>'
+                    f'<span class="c-main"><span class="r-title">{esc(special[key][lang]["title"])}</span>'
+                    f'<span class="r-sub">{esc(first_sentence(special[key][lang]["lead"]))}</span></span></a>'
+                    for key in PAGES))
+            body = f'<section class="hero"><h1 class="big"><span>{t["cats"][cat]}</span></h1></section>{lists}'
+            desc = f'{t["cats"][cat]}: ' + ", ".join(p[lang]["title"] for p in items[:10])
+            write(f"{prefix(lang)}{cat}/", page(lang, f"{cat}/", t["cats"][cat], desc, body))
+            urls.append(f"{prefix(lang)}{cat}/")
+
             for p in items:
                 d = p[lang]
                 path = f"{cat}/{p['slug']}/"
                 other = "en" if lang == "ru" else "ru"
-                alt = path if p.get(other) else f"#{cat}"
+                alt = path if p.get(other) else f"{cat}/"
                 write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]),
                                                     project_body(lang, cat, d, p["years"]),
                                                     image=p.get("cover"), alt_path=alt))
