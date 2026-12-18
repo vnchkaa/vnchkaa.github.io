@@ -37,20 +37,19 @@ syg.ma: [Складки и скольжения](https://syg.ma/@vnchkaa/skladki
 
 ## Избранные статьи
 
-Театр.: [Как сыграть оперу на коми-пермяцком языке в ботаническом саду](https://oteatre.info/istoriya-nemhata/) (История «немхата»: как сыграть оперу на коми-пермяцком языке в ботаническом саду)
+syg.ma: [Как мы делаем фестиваль «Хрупкий»](https://syg.ma/@vnchkaa/kak-my-delaem-festival-hrupkiy) (История проекта, который связывает живущих в России зрителей с художниками-эмигрантами)
+syg.ma: [Как мы сделали «Фестиваль Перфотачки»](https://syg.ma/@vnchkaa/kak-my-sdielali-fiestival-pierfotachki) (История самоорганизованного арт-проекта вокруг серой Toyota Corolla 1987 года)
+syg.ma: [Как мы сделали фестиваль «Место — Действие»](https://syg.ma/@vnchkaa/kak-my-sdelali-festival-mesto-deystvie) (История проекта, который объединил художников и художниц в Бишкеке на создание спектаклей)
+syg.ma: [«Захвачены земли, город пустой»](https://syg.ma/@vnchkaa/zahvacheny-zemli-gorod-pustoy) (Независимый театр Бишкека, Алматы и Ташкента в 20 проектах фестиваля «Место — Действие»)
 Театр.: [Очерки набегов на Москву](https://oteatre.info/ocherki-nabegov-na-moskvu/) (Интервью с Маратом Райымкуловым о спектакле «Дядя Фантомас»)
+syg.ma: [Как подходить к изучению технологий](https://syg.ma/@vnchkaa/intierfieisy-alghoritmy-i-protokoly-pieriedachi-dannykh-kak-podkhodit-k-izuchieniiu-tiekhnologhii) (С помощью чего создаются и воспринимаются цифровые объекты? Расшифровка лекции)
+syg.ma: [Как меняется изучение технологий](https://syg.ma/@vnchkaa/kak-mieniaietsia-izuchieniie-tiekhnologhii) (О современных и исторических методах и подходах)
+syg.ma: [Театр из нулей и единиц](https://syg.ma/@eugenia-ouliankina/tieatr-iz-nuliei-i-iedinits-chto-takoie-tsifrovoi-tieatr-i-zachiem-on-nam) (Что такое цифровой театр и зачем он нам)
 Colta.ru: [Странные российские танцы](https://www.colta.ru/articles/she/27619-vanya-demidkin-intervyu-anna-kozonina-kniga-strannye-tantsy) (Анна Козонина о том, как писать историю современной танцевальной сцены в России)
 Точка зрения: [«Раз оракул так решил, мы со всем согласны»](https://bangbangeducation.ru/point/intierviu/holystick-design/) (Студия Holystick о театральных плакатах, сделанных для Центра им. Мейерхольда)
 Точка зрения: [Абсолютный список: изучаем современное искусство](https://bangbangeducation.ru/point/podborki-i-riefieriensy/absolute-art/) (Что читать, смотреть и слушать — издания, фильмы, лекции, подкасты и каналы)
 Точка зрения: [Mai Yamashita + Naoto Kobayashi](https://bangbangeducation.ru/point/podborki-i-riefieriensy/mai-yamashita-naoto-kobayashi/) (11 арт-работ японского дуэта)
 Точка зрения: [Гид по выставке Валентина Громова](https://bangbangeducation.ru/point/sovriemiennoie-iskusstvo/valentin-gromov/) (Искусствовед Надежда Плунгян, критик Татьяна Сохарева и вдова художника Лариса Громова — о наследии автора)
-syg.ma: [Как мы делаем фестиваль «Хрупкий»](https://syg.ma/@vnchkaa/kak-my-delaem-festival-hrupkiy) (История проекта, который связывает живущих в России зрителей с художниками-эмигрантами)
-syg.ma: [Как мы сделали «Фестиваль Перфотачки»](https://syg.ma/@vnchkaa/kak-my-sdielali-fiestival-pierfotachki) (История самоорганизованного арт-проекта вокруг серой Toyota Corolla 1987 года)
-syg.ma: [Как мы сделали фестиваль «Место — Действие»](https://syg.ma/@vnchkaa/kak-my-sdelali-festival-mesto-deystvie) (История проекта, который объединил художников и художниц в Бишкеке на создание спектаклей в формате сайт-специфик)
-syg.ma: [«Захвачены земли, город пустой»](https://syg.ma/@vnchkaa/zahvacheny-zemli-gorod-pustoy) (Независимый театр Бишкека, Алматы и Ташкента в 20 спектаклях и перформансах второго фестиваля «Место — Действие»)
-syg.ma: [Как подходить к изучению технологий](https://syg.ma/@vnchkaa/intierfieisy-alghoritmy-i-protokoly-pieriedachi-dannykh-kak-podkhodit-k-izuchieniiu-tiekhnologhii) (С помощью чего создаются и воспринимаются цифровые объекты? Расшифровка лекции)
-syg.ma: [Как меняется изучение технологий](https://syg.ma/@vnchkaa/kak-mieniaietsia-izuchieniie-tiekhnologhii) (О современных и исторических методах и подходах)
-syg.ma: [Театр из нулей и единиц](https://syg.ma/@eugenia-ouliankina/tieatr-iz-nuliei-i-iedinits-chto-takoie-tsifrovoi-tieatr-i-zachiem-on-nam) (Что такое цифровой театр и зачем он нам)
 syg.ma: [Артем Томилов о любви, профессии и концептуальном ветре](https://syg.ma/@vnchkaa/artiem-tomilov-o-liubvi-profiessii-i-kontsieptualnom-vietrie-protiv-tieatra) (Расшифровка первого выпуска подкаста «Против театра»)
 syg.ma: [Мария Слоева об эстетике бедного мира](https://syg.ma/@vnchkaa/mariia-sloieva-ob-estietikie-biednogho-mira-protiv-tieatra) (Расшифровка выпуска подкаста «Против театра»)
 syg.ma: [Maailmanloppu о незнакомцах и зрителе, которого терпят](https://syg.ma/@vnchkaa/maailmanloppu-o-nieznakomtsakh-i-zritielie-kotorogho-tierpiat-protiv-tieatra) (Расшифровка выпуска подкаста «Против театра»)
@@ -59,11 +58,9 @@ syg.ma: [Ада Мухина о привилегиях и театре с кол
 Альпина Нон Фикшн: [Алгоритм случайной реальности: машинный интеллект в искусстве](https://nonfiction.ru/stream/algoritm-sluchajnoj-realnosti-mashinnyij-intellekt-v-iskusstve) (Подборка спектаклей с использованием ИИ)
 Журнал «Цех»: [Подборка 9 книг о цифровом искусстве и культуре](https://zeh.media/praktika/knigi/8673915-poleznoye-chteniye) (Советуют художники Денис Протопопов и Ваня Демидкин)
 Журнал «Цех»: [Подборка 11 книг о цифровом искусстве и культуре](https://zeh.media/praktika/knigi/5921836-poleznoye-chteniye) (Дата-феминизм, цифровая культура и русские хакеры)
-Нож: [Художник Понтормо и диджей Павел](https://knife.media/theater-post/) (Как «театр post» превращает зрительный зал в музей и дискотеку)
 Medium: [Подкасты и театр](https://podcasts-prevail.medium.com/%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%81%D1%82%D1%8B-%D0%B8-%D1%82%D0%B5%D0%B0%D1%82%D1%80-d1c37900c580) (Обзор театральных подкастов на русском языке)
 Medium: [Подкасты и театр: снова](https://podcasts-prevail.medium.com/%D0%B5%D1%89%D0%B5-%D1%80%D0%B0%D0%B7-%D0%BF%D1%80%D0%BE-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%81%D1%82%D1%8B-%D0%B8-%D1%82%D0%B5%D0%B0%D1%82%D1%80-785ad82e6e2f) (Второй обзор театральных подкастов на русском языке)
-Spectate: [Бояна Кунст. Производство субъективности. Часть 1](https://spectate.ru/bojana-subj/)
-Spectate: [Бояна Кунст. Производство субъективности. Часть 2](https://spectate.ru/bojana-subj2/)
+Театр.: [Как сыграть оперу на коми-пермяцком языке в ботаническом саду](https://oteatre.info/istoriya-nemhata/) (История «немхата»: как сыграть оперу на коми-пермяцком языке в ботаническом саду)
 
 ## Тексты, выпущенные при моей поддержке
 
