@@ -28,6 +28,7 @@ T = {
                  "education": "Образовательная деятельность"},
         "nav": {"art": "Художественная", "curating": "Кураторская", "education": "Образовательная"},
         "sub": {"author": "Авторские проекты", "participant": "Участие", None: "Проекты"},
+        "cur_projects": "Кураторские проекты", "edu_projects": "Образовательные проекты",
         "other": "En", "more": "Лекции", "photos": "Фото",
         "top": {"projects": "Мои проекты", "publications": "Публикации", "bio": "Обо мне"},
         "meta_note": "*Компания Meta, которой принадлежит Instagram, признана экстремистской и запрещена в РФ.",
@@ -38,6 +39,7 @@ T = {
                  "education": "Educational practice"},
         "nav": {"art": "Artistic", "curating": "Curatorial", "education": "Educational"},
         "sub": {"author": "Own projects", "participant": "Participation", None: "Projects"},
+        "cur_projects": "Curatorial projects", "edu_projects": "Educational projects",
         "other": "Ru", "more": "Lectures", "photos": "Photos",
         "top": {"projects": "My projects", "publications": "Publications", "bio": "About me"},
         "meta_note": "",
@@ -332,13 +334,14 @@ def cat_lists(lang, cat, projects, special):
     lists = ""
     for sub, group in groups:
         if group:
-            lists += table(t["sub"][sub], "".join(
+            label = t["sub"][sub] if sub else {"curating": t["cur_projects"], "education": t["edu_projects"]}.get(cat, t["sub"][None])
+            lists += table(label, "".join(
                 f'<a class="row" href="{prefix(lang)}{cat}/{p["slug"]}/">'
                 f'<span class="c-years">{esc(p["years"])}</span>'
                 f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
                 f'<span class="r-sub">{esc(first_sentence(p[lang]["lead"]))}</span></span></a>'
                 for p in group))
-    return f'<section class="cat" id="{cat}"><h2 class="sec-h">{t["cats"][cat]}</h2>{lists}</section>'
+    return f'<section class="cat" id="{cat}">{lists}</section>'
 
 
 def split_sections(md):
