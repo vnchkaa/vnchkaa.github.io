@@ -123,3 +123,7 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
 
 div.row a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 div.row a:hover { text-decoration-thickness: 2px; }
+
+.to-top { margin: 48px 0 0; }
+.to-top a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.to-top a:hover { text-decoration-thickness: 2px; }

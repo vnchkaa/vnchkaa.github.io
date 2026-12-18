@@ -401,6 +401,11 @@ def bio_body(md):
     return html_out, lead
 
 
+def to_top(lang):
+    label = "Вернуться наверх" if lang == "ru" else "Back to top"
+    return f'<p class="to-top"><a href="#top">{label} ↑</a></p>'
+
+
 def redirect(to):
     return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">'
             f'<link rel="canonical" href="{SITE_URL}{to.split("#")[0]}">'
@@ -483,6 +488,7 @@ def build():
         sections = "".join(cat_lists(lang, c, projects, special) for c in CATS)
         body = f'<section class="hero"><h1 class="big"><span>{t["top"]["projects"]}</span></h1></section>{sections}'
         desc = "; ".join(t["cats"][c] for c in CATS)
+        body += to_top(lang)
         write(f"{prefix(lang)}projects/", page(lang, "projects/", t["top"]["projects"], desc, body))
         urls.append(f"{prefix(lang)}projects/")
 
@@ -491,7 +497,7 @@ def build():
             meta, md = read_md(CONTENT / key / f"{lang}.md")
             title = meta.get("title") or t["top"][key]
             body, lead = render(md)
-            body = f'<section class="hero"><h1 class="big"><span>{esc(title)}</span></h1></section>{body}'
+            body = f'<section class="hero"><h1 class="big"><span>{esc(title)}</span></h1></section>{body}{to_top(lang)}'
             write(f"{prefix(lang)}{key}/", page(lang, f"{key}/", title, plain(lead, 160) or (("Интервью, рецензии, подкасты, статьи и редактура — Ваня Демидкин" if lang == "ru" else "Interviews, reviews, podcasts, articles and editing — Vanya Demidkin")), body))
             urls.append(f"{prefix(lang)}{key}/")
         write(f"{prefix(lang)}education/texts/", redirect(f"{prefix(lang)}publications/"))
