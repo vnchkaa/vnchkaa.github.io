@@ -11,12 +11,12 @@ Iskusstvo Kino: [Interview about the “Fragile” festival in the print magazin
 Prostranstvo: [Site-specific theatre in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (How the first “Place — Action” festival went)
 syg.ma: [Rockets and sweets](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (A guide to a performance about how everything is connected)
 Artuzel: [How to make a performance from three plays based on an algorithm](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (On the performance “Rockets Take Off and Crash, Scatter in the Air”)
-Bumaga: [“To avoid dancing with boys, Masha became a wolf”](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (On making a podcast about slow dances at summer camps)
-Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On reconstructions of past performances in the project “Inexplicably Beautiful”)
-Prostranstvo: [Fluxus](https://telegra.ph/Flyuksus-06-17) (On a workshop on reconstructing past performances)
-Petersburg Theatre Journal: [“It’s a position of not-knowing”](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (On curating and research projects)
-Krapiva: [Words and actions of the Perfobufet project](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (On the projects of the St Petersburg theatre company)
-syg.ma: [Guide: how to win a grant](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (On the principles of finding funding for projects)
+Bumaga: [“To avoid dancing with boys, Masha became a wolf”](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (A podcast about slow dances at children’s camps)
+Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On “Inexplicably Beautiful”, a project reconstructing performances)
+Prostranstvo: [Fluxus](https://telegra.ph/Flyuksus-06-17) (Why reconstruct performances of the past)
+Petersburg Theatre Journal: [“It’s a position of not-knowing”](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (A programmatic interview on curating and theatre research)
+Krapiva: [The words and actions of Perfobufet](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (On the projects of the St Petersburg theatre company)
+syg.ma: [Guide: how to win a grant](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (Finding funding for projects)
 
 ## Reviews of my projects
 

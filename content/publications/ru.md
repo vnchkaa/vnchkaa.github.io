@@ -11,12 +11,12 @@ syg.ma: [Частное свидетельство как документ эп�
 Пространство: [Сайт-специфик театр в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (Как прошел первый фестиваль «Место — Действие»)
 syg.ma: [Ракеты и конфеты](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (Гид по спектаклю о связи всего со всем)
 Артузел: [Как создать спектакль из трех пьес на основе алгоритма](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (О спектакле «Ракеты взлетают и разбиваются рассыпаются в воздухе»)
-Бумага: [«Чтобы не танцевать с мальчиками, Маша стала волком»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (О создании подкаста про медленные танцы в летних лагерях)
-Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О реконструкциях перформансов прошлого в проекте «Необъяснимо прекрасно»)
-Пространство: [Флюксус](https://telegra.ph/Flyuksus-06-17) (О воркшопе по реконструкции перформансов прошлого)
-ПТЖ: [«Это позиция незнания»](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (О кураторстве и исследовательских проектах)
-Крапива: [Слова и действия проекта «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (О проектах петербургской театральной компании)
-syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (О принципах поиска финансирования на проекты)
+Бумага: [«Чтобы не танцевать с мальчиками, Маша стала волком»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (Подкаст о медленных танцах в детских лагерях)
+Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О проекте по реконструкции перформансов «Необъяснимо прекрасно»)
+Пространство: [Флюксус](https://telegra.ph/Flyuksus-06-17) (Зачем реконструировать перформансы прошлого)
+ПТЖ: [«Это позиция незнания»](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (Программное интервью о кураторстве и исследовании театра)
+Крапива: [Слова и действия «Перфобуфета»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (О проектах петербургской театральной компании)
+syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (Поиск финансирования на проекты)
 
 ## Рецензии на мои проекты
 
