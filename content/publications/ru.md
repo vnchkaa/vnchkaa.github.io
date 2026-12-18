@@ -24,9 +24,7 @@ syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-
 Театр.: [«Хрупкий» оказался стойким](https://oteatre.info/hrupkij-okazalsya-stojkim/) (Пять критиков и театроведов о фестивале перформативного театра)
 Театр.: [Повторение и различие](https://oteatre.info/povtorenie-i-razlichie-kontury-performativnogo-na-letnem-festivale-tochka-dostupa/) (О границах перформативности в проекте «Необъяснимо прекрасно»)
 98mag: [Театр в логике собрания](https://www.98mag.kz/gorod/teatr-v-logike-sobraniya-zametki-o-festivale-mesto-dejstvie/) (Заметки о втором фестивале «Место — Действие» в Бишкеке)
-syg.ma: [Рецензия на проект третьего фестиваля «Место — Действие» в одном из самых известных неподцензурных русскоязычных медиа](https://syg.ma/@kiesha-bashinskii/ostovy-i-suhostoi)
 Искусство кино: [Расползающаяся красота](https://kinoart.ru/opinions/new-russian-theater) (О стратегиях нового поколения российских театральных деятелей)
-РГИСИ: [Статья, включающая рассказ о моих проектах, в одном из двух главных российских театральных университетов](https://www.rgisi.ru/assets/files/24645/%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%BE%D0%BD.2021.%E2%84%963%20%2837%29.pdf)
 ГИТИС: [Театр для себя или театр для зрителя](https://gitis.net/upload/iblock/ea7/pmmptxqv03n9rq4afbg4v5fpmcidl20y/almanach_%E2%84%962_2024_236_6%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%8F_87-105.pdf) (О проблемах участия в партиципаторных спектаклях)
 Музей «Гараж»: [После спектакля](https://garagemca.org/event/ilmira-bolotyan-lecture-after-performance-petersburg-independent-theater) (Новые медиумы существования независимого театра Петербурга)
 
