@@ -31,7 +31,7 @@ Garage Museum: [After the performance](https://garagemca.org/event/ilmira-boloty
 
 ## My podcasts
 
-2022–2023: [Medlyachok](https://podcast.ru/1609638812/info) (A podcast about slow dances at children’s camps // One episode, one story told by a listener)
+2022–2023: [Medlyachok](https://podcast.ru/1609638812/info) (A podcast about slow dances at children’s camps)
 2019–2022: [Against Theatre](https://podcast.ru/1473455023) (A podcast about contemporary theatre that doesn’t exist)
 2021: [Only Ours](https://podcast.ru/1590815616) (A podcast about the unexplored figure of Soviet director and teacher Z. Ya. Korogodsky)
 
