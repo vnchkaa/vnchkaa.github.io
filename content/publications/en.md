@@ -4,7 +4,7 @@ title: Publications
 
 ## Interviews with me
 
-syg.ma: [Private testimony as a document of its time](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Underground theatre, Perm’s cultural revolution and nostalgia for the 2010s: translation of an interview from the Slovak magazine kød)
+syg.ma: [Private testimony as a document of its time](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Translation of an interview from the Slovak magazine kød)
 Krapiva: [Interview about the independent projects of my theatre company “Perfobufet”](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet)
 Bumaga: [Interview about creating the independent theatre festival “Fragile”](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/)
 Prostranstvo: [Interview about the work of the theatre festival “Fragile”](https://telegra.ph/SILA-TAJNY-04-08)
