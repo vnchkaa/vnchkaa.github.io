@@ -5,17 +5,17 @@ title: Publications
 ## Interviews with me
 
 syg.ma: [Private testimony as a document of its time](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Translation of an interview from the Slovak magazine kød)
-Krapiva: [Words and actions of the Perfobufet project](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (On the projects of the St Petersburg theatre company)
 Bumaga: [How to run an independent theatre festival](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (The curators of “Fragile” on horizontal ties and emigration)
 Prostranstvo: [The power of secrecy](https://telegra.ph/SILA-TAJNY-04-08) (Interview about the theatre festival “Fragile”)
 Iskusstvo Kino: [Interview about the “Fragile” festival in the print magazine Iskusstvo Kino](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Prostranstvo: [Site-specific theatre in Bishkek](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (How the first “Place — Action” festival went)
-Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On reconstructions of past performances in the project “Inexplicably Beautiful”)
-Prostranstvo: [Fluxus](https://telegra.ph/Flyuksus-06-17) (On a workshop on reconstructing past performances)
 syg.ma: [Rockets and sweets: a guide to a performance about how everything is connected](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (Interview with the team of the performance at the Meyerhold Center)
 Artuzel: [How to make a performance from three plays based on an algorithm](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (On the performance “Rockets Take Off and Crash, Scatter in the Air”)
 Bumaga: [“To avoid dancing with boys, Masha became a wolf”](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (On making a podcast about slow dances at summer camps)
+Afisha: [A fascinating history of performance](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (On reconstructions of past performances in the project “Inexplicably Beautiful”)
+Prostranstvo: [Fluxus](https://telegra.ph/Flyuksus-06-17) (On a workshop on reconstructing past performances)
 Petersburg Theatre Journal: [“It’s a position of not-knowing, but it seems to me that this is the only way to exist today”](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (A programmatic interview in the Petersburg Theatre Journal)
+Krapiva: [Words and actions of the Perfobufet project](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (On the projects of the St Petersburg theatre company)
 syg.ma: [Guide: how to win a grant](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (On the principles of finding funding for projects)
 
 ## Reviews of my projects

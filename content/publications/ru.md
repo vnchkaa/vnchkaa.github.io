@@ -5,17 +5,17 @@ title: Публикации
 ## Интервью со мной
 
 syg.ma: [Частное свидетельство как документ эпохи](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Перевод интервью из словацкого журнала kød)
-Крапива: [Слова и действия проекта «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (О проектах петербургской театральной компании)
 Бумага: [Как проводить независимый театральный фестиваль](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/) (Кураторы «Хрупкого» — о горизонтальных связях и эмиграции)
 Пространство: [Сила тайны](https://telegra.ph/SILA-TAJNY-04-08) (Интервью о театральном фестивале «Хрупкий»)
 Искусство кино: [Интервью о фестивале «Хрупкий» в печатном журнале «Искусство кино»](https://kinoart.ru/texts/novyy-nomer-iskusstva-kino-molodost)
 Пространство: [Сайт-специфик театр в Бишкеке](https://telegra.ph/Mesto--Dejstvie-festival-sajt-specifik-v-Bishkeke-01-28) (Как прошел первый фестиваль «Место — Действие»)
-Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О реконструкциях перформансов прошлого в проекте «Необъяснимо прекрасно»)
-Пространство: [Флюксус](https://telegra.ph/Flyuksus-06-17) (О воркшопе по реконструкции перформансов прошлого)
 syg.ma: [Ракеты и конфеты: гид по спектаклю о связи всего со всем](https://syg.ma/@eugenia-ouliankina/rakiety-i-konfiety-ghid-po-spiektakliu-o-sviazi-vsiegho-so-vsiem) (Интервью с командой спектакля в Центре им. Мейерхольда)
 Артузел: [Как создать спектакль из трех пьес на основе алгоритма](https://artuzel.com/content/rakety-vzletayut-i-rassypayutsya-v-vozduhe-kak-sozdat-spektakl-iz-tryoh-pes-na-osnove) (О спектакле «Ракеты взлетают и разбиваются рассыпаются в воздухе»)
 Бумага: [«Чтобы не танцевать с мальчиками, Маша стала волком»](https://paperpaper.io/chtoby-ne-tancevat-s-malchikami-masha/) (О создании подкаста про медленные танцы в летних лагерях)
+Афиша: [Увлекательная история перформанса](https://www.afisha.ru/article/reenaktment-na-tochke-dostupa/) (О реконструкциях перформансов прошлого в проекте «Необъяснимо прекрасно»)
+Пространство: [Флюксус](https://telegra.ph/Flyuksus-06-17) (О воркшопе по реконструкции перформансов прошлого)
 ПТЖ: [«Это позиция незнания, но мне кажется, что только так сегодня и возможно существовать»](https://ptj.spb.ru/archive/105/look-who-has-come/eto-poziciya-neznaniya-no-mne-kazhetsya-chto-tolko-tak-segodnya-i-vozmozhno-sushhestvovat/) (Программное интервью в «Петербургском театральном журнале»)
+Крапива: [Слова и действия проекта «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet) (О проектах петербургской театральной компании)
 syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) (О принципах поиска финансирования на проекты)
 
 ## Рецензии на мои проекты
