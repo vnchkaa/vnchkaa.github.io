@@ -22,13 +22,13 @@ img { max-width: 100%; height: auto; display: block; }
 .nav { display: flex; gap: 28px; white-space: nowrap; }
 .nav a[aria-current="page"], .nav a:hover, .lang:hover, .h-name:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .nav, .lang { grid-column: 2; grid-row: 1; }
-.nav { justify-self: start; }
+.nav { justify-self: start; margin-left: 120px; }
 .lang { justify-self: end; }
 
 /* На средней ширине меню не помещается с середины — ставим его справа */
 @media (max-width: 1259px) and (min-width: 861px) {
   .site-header { grid-template-columns: 1fr auto auto; column-gap: 40px; }
-  .nav { grid-column: 2; }
+  .nav { grid-column: 2; margin-left: 0; }
   .lang { grid-column: 3; }
 }
 
@@ -90,7 +90,7 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
 @media (max-width: 860px) {
   body { font-size: 18px; }
   .site-header { grid-template-columns: 1fr auto; gap: 6px 10px; }
-  .nav { grid-column: 1 / -1; grid-row: 2; gap: 10px; font-size: 13.5px; flex-wrap: wrap; letter-spacing: -0.01em; }
+  .nav { grid-column: 1 / -1; grid-row: 2; margin-left: 0; gap: 10px; font-size: 13.5px; flex-wrap: wrap; letter-spacing: -0.01em; }
   .split { grid-template-columns: 1fr; gap: 28px; }
   .split .lead { order: -1; }
   .row { grid-template-columns: 1fr; gap: 0; }
