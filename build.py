@@ -316,7 +316,7 @@ def project_body(lang, cat, d, years, wide=False):
     grey = f'<span class="grey">{esc(years)}</span>' if years else ""
     return f"""
 <article class="project">
-  <section class="hero"><h1 class="big"><span>{esc(d['title'])}</span>{grey}</h1></section>
+  <section class="hero hero-section"><h1 class="big"><span>{esc(d['title'])}</span>{grey}</h1></section>
   <section class="split{' wide' if wide else ''}">
     <div class="meta">
       {meta}
