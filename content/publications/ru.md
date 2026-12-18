@@ -71,10 +71,10 @@ Spectate: [Перевод главы из книги «Художник за р�
 ## Тексты, выпущенные при моей поддержке
 
 Perito: [Эссе о молчании](https://perito.media/posts/dokumentalnost-vysshaya-forma-illyuzii) (Пьеса режиссера Бориса Никитина в моем переводе)
-Perito: [Ярлик](https://perito.media/posts/v-lagerya-ne-sazhayut-i-na-tom-spasibo) (Пьеса активистки Надиры Салимовой в моей редактуре)
+Perito: [Ярлик](https://perito.media/posts/v-lagerya-ne-sazhayut-i-na-tom-spasibo) (Пьеса активистки Надиры Салимовой)
 syg.ma: [Большое горе](https://syg.ma/@vlsv/il-grande-dolore-bolshoe-gore) (Эссе художника Виктора Вилисова из спектакля на фестивале «Хрупкий»)
-Театр сопротивления: [Политический театр в России. Поздний и горький опыт самопознания](https://mag.resistancetheatre.org/politicheskij-teatr-v-rossii-pozdnij-i-gorkij-opyt-samopoznanija/) (Кристина Матвиенко о проблемах проявления политического в российском театре)
-Театр сопротивления: [Ненаписанная история. Российский театр в политической перспективе](https://mag.resistancetheatre.org/nenapisannaja-istorija-rossijskij-teatr-v-politicheskoj-perspektive/) (Разговор Александры Дунаевой и Валерия Золотухина о необходимости переосмысления театра)
+syg.ma: [Политический театр в России. Поздний и горький опыт самопознания](https://syg.ma/@resistancetheatre/politichieskii-tieatr-v-rossii-pozdnii-i-ghorkii-opyt-samopoznaniia) (Кристина Матвиенко о проблемах проявления политического в российском театре)
+syg.ma: [Ненаписанная история. Российский театр в политической перспективе](https://syg.ma/@resistancetheatre/nienapisannaia-istoriia-rossiiskii-tieatr-v-politichieskoi-pierspiektivie) (Разговор Александры Дунаевой и Валерия Золотухина о необходимости переосмысления театра)
 Точка зрения: [Что такое трудное наследие](https://bangbangeducation.ru/point/sovriemiennoie-iskusstvo/chto-takoie-trudnoie-nasliediie/) (Статья и подборка материалов о проработке культурных травм с помощью искусства)
 Точка зрения: [Инструменты цифрового искусства](https://bangbangeducation.ru/point/sovriemiennoie-iskusstvo/instrumenty-czifrovogo-iskusstva/) (О коде, алгоритмах и других технологиях)
 Точка зрения: [Против цифры](https://bangbangeducation.ru/point/sovriemiennoie-iskusstvo/protiv-czifry/) (Материалы программы Garage Digital Музея «Гараж» о цифровом искусстве)

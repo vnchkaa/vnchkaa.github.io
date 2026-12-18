@@ -71,10 +71,10 @@ Spectate: [Translation of a chapter from Bojana Kunst’s book “Artist at Work
 ## Texts published with my support
 
 Perito: [Essay on Silence](https://perito.media/posts/dokumentalnost-vysshaya-forma-illyuzii) (A play by director Boris Nikitin in my translation)
-Perito: [Yarlik](https://perito.media/posts/v-lagerya-ne-sazhayut-i-na-tom-spasibo) (A play by activist Nadira Salimova, edited by me)
+Perito: [Yarlik](https://perito.media/posts/v-lagerya-ne-sazhayut-i-na-tom-spasibo) (A play by activist Nadira Salimova)
 syg.ma: [Great Sorrow](https://syg.ma/@vlsv/il-grande-dolore-bolshoe-gore) (An essay by artist Viktor Vilisov from a performance at the “Fragile” festival)
-Theatre of Resistance: [Political theatre in Russia. A late and bitter experience of self-knowledge](https://mag.resistancetheatre.org/politicheskij-teatr-v-rossii-pozdnij-i-gorkij-opyt-samopoznanija/) (Kristina Matvienko on how the political does and doesn’t show itself in Russian theatre)
-Theatre of Resistance: [The unwritten history. Russian theatre in political perspective](https://mag.resistancetheatre.org/nenapisannaja-istorija-rossijskij-teatr-v-politicheskoj-perspektive/) (Alexandra Dunaeva and Valery Zolotukhin in conversation on the need to rethink theatre)
+syg.ma: [Political theatre in Russia. A late and bitter experience of self-knowledge](https://syg.ma/@resistancetheatre/politichieskii-tieatr-v-rossii-pozdnii-i-ghorkii-opyt-samopoznaniia) (Kristina Matvienko on how the political does and doesn’t show itself in Russian theatre)
+syg.ma: [The unwritten history. Russian theatre in political perspective](https://syg.ma/@resistancetheatre/nienapisannaia-istoriia-rossiiskii-tieatr-v-politichieskoi-pierspiektivie) (Alexandra Dunaeva and Valery Zolotukhin in conversation on the need to rethink theatre)
 Tochka Zreniya: [What is difficult heritage](https://bangbangeducation.ru/point/sovriemiennoie-iskusstvo/chto-takoie-trudnoie-nasliediie/) (An article and reading list on working through cultural trauma with art)
 Tochka Zreniya: [Tools of digital art](https://bangbangeducation.ru/point/sovriemiennoie-iskusstvo/instrumenty-czifrovogo-iskusstva/) (On code, algorithms and other technologies)
 Tochka Zreniya: [Against the digital](https://bangbangeducation.ru/point/sovriemiennoie-iskusstvo/protiv-czifry/) (Materials from the Garage Museum’s Garage Digital programme on digital art)
