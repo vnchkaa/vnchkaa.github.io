@@ -42,7 +42,7 @@ syg.ma: [How we make the “Fragile” festival](https://syg.ma/@vnchkaa/kak-my-
 syg.ma: [How we made the “Perfotachki Festival”](https://syg.ma/@vnchkaa/kak-my-sdielali-fiestival-pierfotachki) (The story of a self-organised art project built around a grey 1987 Toyota Corolla)
 syg.ma: [How we made the “Place — Action” festival](https://syg.ma/@vnchkaa/kak-my-sdelali-festival-mesto-deystvie) (The story of a project that brought artists together in Bishkek to make performances)
 syg.ma: [“The lands are seized, the city is empty”](https://syg.ma/@vnchkaa/zahvacheny-zemli-gorod-pustoy) (Independent theatre of Bishkek, Almaty and Tashkent in 20 plays and performances)
-Teatr.: [Sketches of raids on Moscow](https://oteatre.info/ocherki-nabegov-na-moskvu/) (An interview with Marat Raiymkulov about the performance “Uncle Fantomas”)
+Teatr.: [Sketches of raids on Moscow](https://oteatre.info/ocherki-nabegov-na-moskvu/) (An interview with Marat Raiymkulov and three reviews of the performance “Uncle Fantomas”)
 syg.ma: [How to approach the study of technology](https://syg.ma/@vnchkaa/intierfieisy-alghoritmy-i-protokoly-pieriedachi-dannykh-kak-podkhodit-k-izuchieniiu-tiekhnologhii) (What are digital objects made and perceived with? A lecture transcript)
 syg.ma: [How the study of technology is changing](https://syg.ma/@vnchkaa/kak-mieniaietsia-izuchieniie-tiekhnologhii) (On contemporary and historical methods and approaches)
 syg.ma: [Theatre of zeros and ones](https://syg.ma/@eugenia-ouliankina/tieatr-iz-nuliei-i-iedinits-chto-takoie-tsifrovoi-tieatr-i-zachiem-on-nam) (What digital theatre is and why we need it)

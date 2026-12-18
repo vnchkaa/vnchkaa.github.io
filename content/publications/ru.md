@@ -42,7 +42,7 @@ syg.ma: [Как мы делаем фестиваль «Хрупкий»](https:/
 syg.ma: [Как мы сделали «Фестиваль Перфотачки»](https://syg.ma/@vnchkaa/kak-my-sdielali-fiestival-pierfotachki) (История самоорганизованного арт-проекта вокруг серой Toyota Corolla 1987 года)
 syg.ma: [Как мы сделали фестиваль «Место — Действие»](https://syg.ma/@vnchkaa/kak-my-sdelali-festival-mesto-deystvie) (История проекта, который объединил художников и художниц в Бишкеке на создание спектаклей)
 syg.ma: [«Захвачены земли, город пустой»](https://syg.ma/@vnchkaa/zahvacheny-zemli-gorod-pustoy) (Независимый театр Бишкека, Алматы и Ташкента в 20 спектаклях и перформансах)
-Театр.: [Очерки набегов на Москву](https://oteatre.info/ocherki-nabegov-na-moskvu/) (Интервью с Маратом Райымкуловым о спектакле «Дядя Фантомас»)
+Театр.: [Очерки набегов на Москву](https://oteatre.info/ocherki-nabegov-na-moskvu/) (Интервью с Маратом Райымкуловым и три рецензии о спектакле «Дядя Фантомас»)
 syg.ma: [Как подходить к изучению технологий](https://syg.ma/@vnchkaa/intierfieisy-alghoritmy-i-protokoly-pieriedachi-dannykh-kak-podkhodit-k-izuchieniiu-tiekhnologhii) (С помощью чего создаются и воспринимаются цифровые объекты? Расшифровка лекции)
 syg.ma: [Как меняется изучение технологий](https://syg.ma/@vnchkaa/kak-mieniaietsia-izuchieniie-tiekhnologhii) (О современных и исторических методах и подходах)
 syg.ma: [Театр из нулей и единиц](https://syg.ma/@eugenia-ouliankina/tieatr-iz-nuliei-i-iedinits-chto-takoie-tsifrovoi-tieatr-i-zachiem-on-nam) (Что такое цифровой театр и зачем он нам)
