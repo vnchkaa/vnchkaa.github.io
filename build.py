@@ -367,7 +367,15 @@ def publications_body(md):
             line = line.strip()
             if not line:
                 continue
-            m = re.match(r"^(.*?):\s*\[(.+?)\]\((\S+?)\)\s*(.*)$", line)
+            def inline(x):
+                return re.sub(r"^<p>|</p>$", "", md_html(x, "/").strip())
+            pm = re.match(r"^\[([^\]]+)\]\((\S+?)\)\s*[—–-]\s*(.+)$", line)
+            if pm:
+                name, url, rest = pm.groups()
+                rows += (f'<div class="row"><span class="c-years"><a href="{esc(url)}" target="_blank" rel="noopener">{esc(name)}</a></span>'
+                         f'<span class="c-main">{inline(rest)}</span></div>')
+                continue
+            m = re.match(r"^([^\[\]]*?):\s*\[(.+?)\]\((\S+?)\)\s*(.*)$", line)
             if m:
                 src, name, url, note = m.groups()
                 note = note.strip().strip("()")
@@ -375,7 +383,7 @@ def publications_body(md):
                          f'<span class="c-years">{esc(src)}</span><span class="c-main"><span class="r-title">{esc(name)}</span>'
                          + (f'<span class="r-sub">{esc(note)}</span>' if note else "") + '</span></a>')
             else:
-                rows += f'<div class="row"><span class="c-years"></span><span class="c-main">{md_html(line, "/")}</span></div>'
+                rows += f'<div class="row"><span class="c-years"></span><span class="c-main">{inline(line)}</span></div>'
         html_out += table(esc(title), rows)
     return html_out, lead
 

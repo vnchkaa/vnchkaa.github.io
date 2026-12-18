@@ -120,3 +120,6 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
   .cat { scroll-margin-top: 84px; }
   .prose-text { font-size: 17px; }
 }
+
+div.row a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+div.row a:hover { text-decoration-thickness: 2px; }
