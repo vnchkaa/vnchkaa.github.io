@@ -338,12 +338,6 @@ def cat_lists(lang, cat, projects, special):
                 f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
                 f'<span class="r-sub">{esc(first_sentence(p[lang]["lead"]))}</span></span></a>'
                 for p in group))
-    if cat == "education":
-        lists += table(t["more"], "".join(
-            f'<a class="row" href="{prefix(lang)}education/{key}/"><span class="c-years"></span>'
-            f'<span class="c-main"><span class="r-title">{esc(special[key][lang]["title"])}</span>'
-            f'<span class="r-sub">{esc(first_sentence(special[key][lang]["lead"]))}</span></span></a>'
-            for key in PAGES))
     return f'<section class="cat" id="{cat}"><h2 class="sec-h">{t["cats"][cat]}</h2>{lists}</section>'
 
 
