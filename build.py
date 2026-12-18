@@ -29,7 +29,7 @@ T = {
         "nav": {"art": "Художественная", "curating": "Кураторская", "education": "Образовательная"},
         "sub": {"author": "Авторские проекты", "participant": "Участие", None: "Проекты"},
         "other": "En", "more": "Лекции", "photos": "Фото",
-        "top": {"projects": "Проекты", "publications": "Публикации", "bio": "Биография"},
+        "top": {"projects": "Мои проекты", "publications": "Публикации", "bio": "Обо мне"},
         "meta_note": "*Компания Meta, которой принадлежит Instagram, признана экстремистской и запрещена в РФ.",
     },
     "en": {
@@ -39,7 +39,7 @@ T = {
         "nav": {"art": "Artistic", "curating": "Curatorial", "education": "Educational"},
         "sub": {"author": "Own projects", "participant": "Participation", None: "Projects"},
         "other": "Ru", "more": "Lectures", "photos": "Photos",
-        "top": {"projects": "Projects", "publications": "Publications", "bio": "Biography"},
+        "top": {"projects": "My projects", "publications": "Publications", "bio": "About me"},
         "meta_note": "",
     },
 }

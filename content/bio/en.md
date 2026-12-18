@@ -1,5 +1,5 @@
 ---
-title: Biography
+title: About me
 ---
 
 Vanya Demidkin (b. 1998, St Petersburg) is an artist and curator working with theatre and performance. He makes festivals, laboratories and digital projects, takes part in performances as an author and performer, lectures and writes. His focus is the social and political impact on art and participatory projects that involve different communities.
