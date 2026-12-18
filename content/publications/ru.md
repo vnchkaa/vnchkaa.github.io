@@ -20,13 +20,13 @@ syg.ma: [Гайд: как выиграть грант](https://syg.ma/@bbe/gayd-
 
 ## Рецензии на мои проекты
 
-Театр.: [Ход вещей](https://oteatre.info/hod-veshhej-dva-spektaklya-festivalya-noname/) (О спектакле «Ракеты взлетают и разбиваются рассыпаются в воздухе»)
 Театр.: [«Хрупкий» оказался стойким](https://oteatre.info/hrupkij-okazalsya-stojkim/) (Пять критиков и театроведов о фестивале перформативного театра)
-Театр.: [Повторение и различие](https://oteatre.info/povtorenie-i-razlichie-kontury-performativnogo-na-letnem-festivale-tochka-dostupa/) (О границах перформативности в проекте «Необъяснимо прекрасно»)
-98mag: [Театр в логике собрания](https://www.98mag.kz/gorod/teatr-v-logike-sobraniya-zametki-o-festivale-mesto-dejstvie/) (Заметки о втором фестивале «Место — Действие» в Бишкеке)
 syg.ma: [Складки и скольжения](https://syg.ma/@vnchkaa/skladki-i-skolzheniya) (Как на фестивале в Бишкеке встретились локальная и эмигрантская культуры)
-Искусство кино: [Расползающаяся красота](https://kinoart.ru/opinions/new-russian-theater) (О стратегиях нового поколения российских театральных деятелей)
+98mag: [Театр в логике собрания](https://www.98mag.kz/gorod/teatr-v-logike-sobraniya-zametki-o-festivale-mesto-dejstvie/) (Заметки о втором фестивале «Место — Действие» в Бишкеке)
+Театр.: [Ход вещей](https://oteatre.info/hod-veshhej-dva-spektaklya-festivalya-noname/) (О спектакле «Ракеты взлетают и разбиваются рассыпаются в воздухе»)
+Театр.: [Повторение и различие](https://oteatre.info/povtorenie-i-razlichie-kontury-performativnogo-na-letnem-festivale-tochka-dostupa/) (О границах перформативности в проекте «Необъяснимо прекрасно»)
 ГИТИС: [Театр для себя или театр для зрителя](https://gitis.net/upload/iblock/ea7/pmmptxqv03n9rq4afbg4v5fpmcidl20y/almanach_%E2%84%962_2024_236_6%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%8F_87-105.pdf) (О проблемах участия в партиципаторных спектаклях)
+Искусство кино: [Расползающаяся красота](https://kinoart.ru/opinions/new-russian-theater) (О стратегиях нового поколения российских театральных деятелей)
 Музей «Гараж»: [После спектакля](https://garagemca.org/event/ilmira-bolotyan-lecture-after-performance-petersburg-independent-theater) (Новые медиумы существования независимого театра Петербурга)
 
 ## Мои подкасты

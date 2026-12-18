@@ -20,13 +20,13 @@ syg.ma: [Guide: how to win a grant](https://syg.ma/@bbe/gayd-kak-vyigrat-grant) 
 
 ## Reviews of my projects
 
-Teatr.: [The course of things](https://oteatre.info/hod-veshhej-dva-spektaklya-festivalya-noname/) (On the performance “Rockets Take Off and Crash, Scatter in the Air”)
 Teatr.: [“Fragile” turned out to be resilient](https://oteatre.info/hrupkij-okazalsya-stojkim/) (Five critics and theatre scholars on the festival of performative theatre)
-Teatr.: [Repetition and difference](https://oteatre.info/povtorenie-i-razlichie-kontury-performativnogo-na-letnem-festivale-tochka-dostupa/) (On the boundaries of the performative in the project “Inexplicably Beautiful”)
-98mag: [Theatre in the logic of assembly](https://www.98mag.kz/gorod/teatr-v-logike-sobraniya-zametki-o-festivale-mesto-dejstvie/) (Notes on the second “Place — Action” festival in Bishkek)
 syg.ma: [Folds and slips](https://syg.ma/@vnchkaa/skladki-i-skolzheniya) (How local and émigré cultures met at a festival in Bishkek)
-Iskusstvo Kino: [Sprawling beauty](https://kinoart.ru/opinions/new-russian-theater) (On the strategies of a new generation of Russian theatre makers)
+98mag: [Theatre in the logic of assembly](https://www.98mag.kz/gorod/teatr-v-logike-sobraniya-zametki-o-festivale-mesto-dejstvie/) (Notes on the second “Place — Action” festival in Bishkek)
+Teatr.: [The course of things](https://oteatre.info/hod-veshhej-dva-spektaklya-festivalya-noname/) (On the performance “Rockets Take Off and Crash, Scatter in the Air”)
+Teatr.: [Repetition and difference](https://oteatre.info/povtorenie-i-razlichie-kontury-performativnogo-na-letnem-festivale-tochka-dostupa/) (On the boundaries of the performative in the project “Inexplicably Beautiful”)
 GITIS: [Theatre for oneself or theatre for the audience](https://gitis.net/upload/iblock/ea7/pmmptxqv03n9rq4afbg4v5fpmcidl20y/almanach_%E2%84%962_2024_236_6%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D1%8F_87-105.pdf) (On the problems of participation in participatory performances)
+Iskusstvo Kino: [Sprawling beauty](https://kinoart.ru/opinions/new-russian-theater) (On the strategies of a new generation of Russian theatre makers)
 Garage Museum: [After the performance](https://garagemca.org/event/ilmira-bolotyan-lecture-after-performance-petersburg-independent-theater) (New media of existence for St Petersburg’s independent theatre)
 
 ## My podcasts
