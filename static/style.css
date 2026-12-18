@@ -127,3 +127,4 @@ div.row a:hover { text-decoration-thickness: 2px; }
 .to-top { margin: 48px 0 0; }
 .to-top a { text-decoration: none; }
 .to-top a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.to-top .arrow { display: inline-block; width: 0.6em; height: 0.7em; vertical-align: 0; }

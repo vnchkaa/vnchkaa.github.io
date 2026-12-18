@@ -397,7 +397,9 @@ def bio_body(md):
 
 def to_top(lang):
     label = "Вернуться наверх" if lang == "ru" else "Back to top"
-    return f'<p class="to-top"><a href="#top">{label} ↑</a></p>'
+    arrow = ('<svg class="arrow" viewBox="0 0 12 14" aria-hidden="true">'
+             '<path d="M6 13V1.6M1 6.4 6 1.4l5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>')
+    return f'<p class="to-top"><a href="#top">{label}&nbsp;{arrow}</a></p>'
 
 
 def redirect(to):
