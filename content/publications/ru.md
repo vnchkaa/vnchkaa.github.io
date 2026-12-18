@@ -41,7 +41,7 @@ syg.ma: [Складки и скольжения](https://syg.ma/@vnchkaa/skladki
 syg.ma: [Как мы делаем фестиваль «Хрупкий»](https://syg.ma/@vnchkaa/kak-my-delaem-festival-hrupkiy) (История проекта, который связывает живущих в России зрителей с художниками-эмигрантами)
 syg.ma: [Как мы сделали «Фестиваль Перфотачки»](https://syg.ma/@vnchkaa/kak-my-sdielali-fiestival-pierfotachki) (История самоорганизованного арт-проекта вокруг серой Toyota Corolla 1987 года)
 syg.ma: [Как мы сделали фестиваль «Место — Действие»](https://syg.ma/@vnchkaa/kak-my-sdelali-festival-mesto-deystvie) (История проекта, который объединил художников и художниц в Бишкеке на создание спектаклей)
-syg.ma: [«Захвачены земли, город пустой»](https://syg.ma/@vnchkaa/zahvacheny-zemli-gorod-pustoy) (Независимый театр Бишкека, Алматы и Ташкента в 20 проектах фестиваля «Место — Действие»)
+syg.ma: [«Захвачены земли, город пустой»](https://syg.ma/@vnchkaa/zahvacheny-zemli-gorod-pustoy) (Независимый театр Бишкека, Алматы и Ташкента в 20 спектаклях и перформансах)
 Театр.: [Очерки набегов на Москву](https://oteatre.info/ocherki-nabegov-na-moskvu/) (Интервью с Маратом Райымкуловым о спектакле «Дядя Фантомас»)
 syg.ma: [Как подходить к изучению технологий](https://syg.ma/@vnchkaa/intierfieisy-alghoritmy-i-protokoly-pieriedachi-dannykh-kak-podkhodit-k-izuchieniiu-tiekhnologhii) (С помощью чего создаются и воспринимаются цифровые объекты? Расшифровка лекции)
 syg.ma: [Как меняется изучение технологий](https://syg.ma/@vnchkaa/kak-mieniaietsia-izuchieniie-tiekhnologhii) (О современных и исторических методах и подходах)
