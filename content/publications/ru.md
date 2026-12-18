@@ -4,7 +4,7 @@ title: Публикации
 
 ## Интервью со мной
 
-syg.ma: [Перевод интервью из словацкого журнала kød о спектакле «Путевой очерк»](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi)
+syg.ma: [Частное свидетельство как документ эпохи](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi) (Подпольный театр, пермская культурная революция и ностальгия по 2010-м: перевод интервью из словацкого журнала kød)
 Крапива: [Интервью о независимых проектах моей театральной компании «Перфобуфет»](https://syg.ma/@vnchkaa/chill-vaib-situativnaia-viertikal-na-bazie-ghorizontali-mnoghotochiie-slova-i-dieistviia-proiekta-pierfobufiet)
 Бумага: [Интервью о создании независимого театрального фестиваля «Хрупкий»](https://paperpaper.io/kak-provodit-nezavisimyj-teatraln/)
 Пространство: [Интервью о деятельности театрального фестиваля «Хрупкий»](https://telegra.ph/SILA-TAJNY-04-08)
