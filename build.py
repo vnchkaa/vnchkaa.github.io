@@ -360,7 +360,7 @@ def publications_body(md):
     """Строки вида «Издание: [Название](ссылка) (примечание)» → таблица."""
     intro, parts = split_sections(md)
     lead = md_html(intro, "/")
-    html_out = f'<section class="split"><div class="meta"></div><div class="lead">{lead}</div></section>'
+    html_out = f'<section class="split"><div class="meta"></div><div class="lead">{lead}</div></section>' if intro.strip() else ""
     for title, rest in parts:
         rows = ""
         for line in rest.splitlines():
@@ -492,7 +492,7 @@ def build():
             title = meta.get("title") or t["top"][key]
             body, lead = render(md)
             body = f'<section class="hero"><h1 class="big"><span>{esc(title)}</span></h1></section>{body}'
-            write(f"{prefix(lang)}{key}/", page(lang, f"{key}/", title, plain(lead, 160), body))
+            write(f"{prefix(lang)}{key}/", page(lang, f"{key}/", title, plain(lead, 160) or (("Интервью, рецензии, подкасты, статьи и редактура — Ваня Демидкин" if lang == "ru" else "Interviews, reviews, podcasts, articles and editing — Vanya Demidkin")), body))
             urls.append(f"{prefix(lang)}{key}/")
         write(f"{prefix(lang)}education/texts/", redirect(f"{prefix(lang)}publications/"))
 

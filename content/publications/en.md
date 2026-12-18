@@ -2,8 +2,6 @@
 title: Publications
 ---
 
-Studying art is part of my practice, expressed among other things in texts: interviews, articles, reviews and guides in specialist and city media. I also run the Telegram channel [pishi performens](https://t.me/pshperform) (“write performance”) on these topics. Most texts are in Russian.
-
 ## Interviews with me
 
 syg.ma: [Translation of an interview from the Slovak magazine kød about the performance “Travel Sketch”](https://syg.ma/@vnchkaa/chastnoe-svidetelstvo-kak-dokument-epohi)
