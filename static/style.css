@@ -10,7 +10,7 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
 body { margin: 0; background: #fff; color: var(--fg); font-size: 20px; line-height: 1.3; font-weight: 500; }
-a { color: inherit; text-decoration: none; text-decoration-skip-ink: none; }
+a { color: inherit; text-decoration: none; text-decoration-skip-ink: none; text-underline-offset: 5px; }
 img { max-width: 100%; height: auto; display: block; }
 
 /* Хедер: четыре колонки, как в референсе */
@@ -46,7 +46,7 @@ main { padding: 0 var(--pad) 80px; }
 .meta p { margin: 0 0 18px; }
 .meta h3 { font-size: 18px; font-weight: 500; color: var(--grey); margin: 0 0 4px; }
 .meta .m-block { margin-bottom: 22px; }
-.meta a, .lead a, .media a { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.meta a, .lead a, .media a { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
 .meta blockquote { margin: 0 0 12px; }
 .lead { font-size: clamp(22px, 2.1vw, 34px); line-height: 1.22; letter-spacing: -0.01em; }
 .lead p { margin: 0 0 0.9em; }
@@ -70,7 +70,7 @@ main { padding: 0 var(--pad) 80px; }
 .c-main, .r-title { display: block; }
 .r-sub { display: block; color: var(--grey); }
 .c-side { grid-column: 2; color: var(--grey); margin-top: -4px; }
-a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 
 /* Фото */
 .media { padding-top: 12px; }
@@ -121,9 +121,9 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2p
   .prose-text { font-size: 17px; }
 }
 
-div.row a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+div.row a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 div.row a:hover { text-decoration-thickness: 2px; }
 
 .to-top { margin: 48px 0 0; }
-.to-top a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.to-top a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 .to-top a:hover { text-decoration-thickness: 2px; }
