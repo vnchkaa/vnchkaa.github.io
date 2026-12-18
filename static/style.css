@@ -20,7 +20,7 @@ img { max-width: 100%; height: auto; display: block; }
   padding: 14px var(--pad); align-items: baseline;
 }
 .nav { display: flex; gap: 28px; white-space: nowrap; }
-.nav a[aria-current="page"], .nav a:hover, .lang:hover, .h-name:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.nav a[aria-current="page"], .nav a:hover, .lang:hover, .h-name:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; }
 .nav, .lang { grid-column: 2; grid-row: 1; }
 .nav { justify-self: start; margin-left: 120px; }
 .lang { justify-self: end; }
