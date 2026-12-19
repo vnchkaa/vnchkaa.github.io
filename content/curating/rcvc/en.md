@@ -2,6 +2,7 @@
 title: #RussianCultureVsCOVID19
 years: 2020
 cover: 01.jpg
+subtitle: A media project on Russian culture after the start of the coronavirus pandemic
 ---
 
 A media project about what was happening in Russian culture after the pandemic began. We collected interviews, recordings of performances and other content shared by cultural institutions and practitioners to help audiences and professionals get through the lockdown.

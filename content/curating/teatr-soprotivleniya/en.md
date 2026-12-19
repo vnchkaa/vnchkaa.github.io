@@ -2,6 +2,7 @@
 title: Resistance Theatre
 years: 2022–2023
 cover: 01.jpg
+subtitle: A digital platform
 ---
 
 > In June 2022 I started working on the project as a co-organiser of the platform and co-curator of the first season’s programme, which ran from November 2022 to February 2023.

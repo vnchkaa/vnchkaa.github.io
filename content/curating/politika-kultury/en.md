@@ -2,6 +2,7 @@
 title: Politics of Culture
 years: 2022–2025
 cover: 01.jpg
+subtitle: A charity online festival
 ---
 
 A series of charity online festivals in support of people in Ukraine affected by the war. The programme included lectures on political art, performances and films; 430,000 roubles were raised and transferred to [Helping To Leave](https://helpingtoleave.org/en).

@@ -2,6 +2,7 @@
 title: Perfotachka Moscow Week
 years: 2021
 cover: 01.jpg
+subtitle: A showcase of the self-organised festival at the Meyerhold Center
 ---
 
 A self-organised festival whose programme was built entirely around Perfotachka — a grey 1987 Toyota Corolla. The programme was made up of projects in the field of so-called Live Art: performances, shows, actions, installations and other “live” art forms. From 19 to 25 November, in different parts of Moscow, artists from Moscow and from other cities (St Petersburg and Minsk) showed their works in collaboration with Perfotachka: Elina Kulikova, Fyodor Kurekhin, Yulia Arsen, Fyodor Kokorev, the DramaTechie team, Maria Patsyuk and others.

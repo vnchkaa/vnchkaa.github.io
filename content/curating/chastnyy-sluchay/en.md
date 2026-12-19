@@ -2,6 +2,7 @@
 title: Particular Case
 years: 2021
 cover: 01.jpg
+subtitle: A laboratory of theatre and performance for one spectator
 ---
 
 A theatre and performance laboratory for one spectator at the Kosmos Youth Theatre Centre (Tyumen)

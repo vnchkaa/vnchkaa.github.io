@@ -1,7 +1,8 @@
 ---
 title: Place — Action
-years: 2024–2025
+years: 2024–2026
 cover: 01.jpg
+subtitle: A contemporary theatre festival held annually in Bishkek
 ---
 
 > From 20 to 29 September 2024, Bishkek hosted the first Place — Action theatre festival. It presented 12 site-specific performances. Such performances can be played only in one space and nowhere else; they cannot be moved to another place. The location itself defines their dramaturgy, theme and material.

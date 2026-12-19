@@ -2,6 +2,7 @@
 title: Fragile
 years: 2024–2025
 cover: 01.jpg
+subtitle: A festival of performative theatre held three times in Moscow
 ---
 
 The programme of the Fragile festival is built around performative theatre, where the boundaries between spectators, actors and characters dissolve, as do those between the conventions of theatre and the unconditional nature of performance. The projects come from artists living in Russia and from those who recently left, but this is not touring in the usual sense: every project was made by us, the festival curators, with our own hands.

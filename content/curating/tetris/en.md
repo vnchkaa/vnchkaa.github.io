@@ -2,6 +2,7 @@
 title: Tetris
 years: 2021
 cover: 01.jpg
+subtitle: Presentation of “SHAG-6”, a collection of German-language theatre texts
 ---
 
 A presentation of SHAG-6, an anthology of German-language plays.

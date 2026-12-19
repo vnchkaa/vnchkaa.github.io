@@ -2,6 +2,7 @@
 title: Perfotachka Festival
 years: 2021
 cover: 01.jpg
+subtitle: A self-organised festival built around a grey 1987 Toyota Corolla
 ---
 
 A self-organised festival whose programme was built entirely around Perfotachka — a grey 1987 Toyota Corolla. Works were accepted through an open call with no selection: the programme included every project idea that had reached a tangible stage of development. This is how the size of the festival was determined — more than 30 artists from different cities and over 40 festival showings.
