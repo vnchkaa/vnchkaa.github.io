@@ -550,7 +550,7 @@ def build():
                 path = f"{cat}/{p['slug']}/"
                 other = "en" if lang == "ru" else "ru"
                 alt = path if p.get(other) else "projects/"
-                write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]),
+                write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]) or d.get("subtitle", ""),
                                                     project_body(lang, cat, d, p["years"]),
                                                     image=p.get("cover"), alt_path=alt))
                 urls.append(f"{prefix(lang)}{path}")
@@ -558,7 +558,7 @@ def build():
         for key in PAGES:
             d = special[key][lang]
             path = f"education/{key}/"
-            write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]),
+            write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]) or d.get("subtitle", ""),
                                                 project_body(lang, "education", d, "", wide=True)))
             urls.append(f"{prefix(lang)}{path}")
 
