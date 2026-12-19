@@ -2,6 +2,7 @@
 title: Do Not Park Cars
 years: 2019–2020
 cover: 01.jpg
+subtitle: A series of performative lectures made for the Mayakovsky Library
 ---
 
 A series of performative lectures made for the Mayakovsky Library.

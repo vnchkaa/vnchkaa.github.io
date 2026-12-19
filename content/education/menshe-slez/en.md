@@ -1,7 +1,8 @@
 ---
 title: Less Tears
-years: 2019
+years: 2019–2020
 cover: 01.jpg
+subtitle: Reading groups
 ---
 
 A reading group at the Skorokhod venue and the Mayakovsky Library, where we look at theatre through the lens of philosophical theory. We talk about the opposite limits of writing about theatre: from texts directly related to it to ecological manifestos and articles on love, politics and labour.

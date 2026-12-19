@@ -2,6 +2,7 @@
 title: #RussianCultureVsCOVID19
 years: 2020
 cover: 01.jpg
+subtitle: A media project on Russian culture after the start of the coronavirus pandemic
 ---
 
 A non-commercial horizontal initiative covering Russian culture after the start of the coronavirus pandemic in March 2020.

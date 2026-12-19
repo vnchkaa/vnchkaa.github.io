@@ -2,6 +2,7 @@
 title: Only Ours
 years: 2021
 cover: 01.jpg
+subtitle: A podcast about the unexplored figure of Soviet director and teacher Z. Ya. Korogodsky
 ---
 
 A podcast about the Soviet director and educator Zinovy Korogodsky. We talked to his son, colleagues, and theatre experts.
