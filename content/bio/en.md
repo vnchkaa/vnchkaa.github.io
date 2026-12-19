@@ -8,7 +8,7 @@ In 2016–2020 he studied for a BA in Literature at the joint programme of Bard 
 
 ## From theory to practice (2018–2020)
 
-He came to artistic practice through theory. In 2018 he attended the theatre criticism laboratory of the Context. Diana Vishneva festival and the “Dog Syndrome” dance laboratory at the Garage Museum, and later the educational programmes of the Diaghilev Festival in Perm and the Access Point festival in St Petersburg. He wrote about theatre and performance for Colta.ru, Teatr. magazine, Petersburg Theatre Journal, Wonderzine, syg.ma and Tochka Zreniya.
+He came to artistic practice through theory. In 2018 he attended the theatre criticism laboratory of the Context. Diana Vishneva festival and the “Dog Syndrome” dance laboratory at the Garage Museum, and later the educational programmes of the Diaghilev Festival in Perm and the Access Point festival in St Petersburg. He wrote about theatre and performance for Colta.ru, Teatr. magazine, Petersburg Theatre Journal, syg.ma and Tochka Zreniya.
 
 In these years he launched his own media and educational initiatives: the podcast on contemporary theatre *Against Theatre* (2019–2022; 14 episodes and over 35,000 plays), the reading group *Less Tears* at the Skorokhod venue and the Mayakovsky Library (2019), the series of performative lectures *Do Not Park Cars* (2019–2020), the #RussianCultureVsCOVID19 initiative on Russian culture during the pandemic (2020) and the online course *Digital Theatre Course* (2020).
 
@@ -28,7 +28,7 @@ He also released *Only Ours*, a podcast about the director and teacher Zinovy Ko
 
 ## War and emigration (2022–2023)
 
-Two months after the start of the war he launched *Politics of Culture*, a series of charity online festivals that raised 430,000 roubles for Helping To Leave. From June 2022 he co-organised the digital platform Resistance Theatre and co-curated its first season: laboratories, a tour of the performance *Bye, Dad* to Almaty, Yerevan, Tbilisi and Bishkek, an online performance with the Norwegian company Pikene på Broen and a broadcast of Lyubimovka Echo in Paris. In 2022 he received the Goethe-Institut’s Nothilfestipendien grant.
+Two months after the start of the war he launched *Politics of Culture*, a series of charity online festivals. From June 2022 he co-organised the digital platform Resistance Theatre and co-curated its first season: laboratories, a tour of the performance *Bye, Dad* to Almaty, Yerevan, Tbilisi and Bishkek, an online performance with the Norwegian company Pikene på Broen and a broadcast of Lyubimovka Echo in Paris. In 2022 he received the Goethe-Institut’s Nothilfestipendien grant.
 
 Since then he has worked in countries that have become centres of Russian-speaking emigration — Kazakhstan, Kyrgyzstan and Georgia — as well as in Slovakia, Norway, Israel and the Czech Republic. In 2023 he took part in Artem Tomilov’s project *They Are Not Here* about St Petersburg artists who left in 2022.
 

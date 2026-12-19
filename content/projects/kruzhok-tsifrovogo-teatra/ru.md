@@ -20,9 +20,9 @@ subtitle: Асинхронный онлайн-курс на базе Центр�
 
 ## Материалы из курса
 
-syg.ma: “[Театр из нулей и единиц: что такое цифровой театр и зачем он нам](https://syg.ma/@eugenia-ouliankina/tieatr-iz-nuliei-i-iedinits-chto-takoie-tsifrovoi-tieatr-i-zachiem-on-nam)”
+syg.ma: «[Театр из нулей и единиц: что такое цифровой театр и зачем он нам](https://syg.ma/@eugenia-ouliankina/tieatr-iz-nuliei-i-iedinits-chto-takoie-tsifrovoi-tieatr-i-zachiem-on-nam)»
 
-syg.ma: “[Интерфейсы, алгоритмы и протоколы передачи данных. Как изучать технологии](https://syg.ma/@vnchkaa/intierfieisy-alghoritmy-i-protokoly-pieriedachi-dannykh-kak-podkhodit-k-izuchieniiu-tiekhnologhii)”
+syg.ma: «[Интерфейсы, алгоритмы и протоколы передачи данных. Как изучать технологии](https://syg.ma/@vnchkaa/intierfieisy-alghoritmy-i-protokoly-pieriedachi-dannykh-kak-podkhodit-k-izuchieniiu-tiekhnologhii)»
 
 ![](02.png)
 
