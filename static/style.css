@@ -151,3 +151,4 @@ div.row a:hover { text-decoration-thickness: 2px; }
 .home .split .lead > :last-child { margin-bottom: 0; }
 @media (max-width: 860px) { .home .split { margin-bottom: 31px; } }
 .dash { margin: 0 1px; }
+.big .dash, .dash { display: inline !important; }
