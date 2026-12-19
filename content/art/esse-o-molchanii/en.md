@@ -2,6 +2,7 @@
 title: Essay on Silence
 years: 2025
 type: author
+order: 1
 subtitle: Translation and publication of a play by Swiss director Boris Nikitin
 ---
 
