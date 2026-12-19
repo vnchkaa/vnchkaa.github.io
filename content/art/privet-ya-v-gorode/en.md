@@ -3,6 +3,7 @@ title: Hi! I’m in Town!
 years: 2024
 type: participant
 cover: 01.jpg
+subtitle: A game performance with no spectators
 ---
 
 A game-performance with no spectators. From the moment they enter the space, everyone becomes a participant and enters into dialogue, forming a momentary community. Together we create a small alternative city and fill it with our own meanings and personal experience. With a clear structure, the content of the performance depends on everyone — the organisers and the spectator-participants, our mood, attitudes and values, thoughts and desire to exist in dialogue.

@@ -3,6 +3,7 @@ title: I’m Lifting Off the Ground
 years: 2024
 type: participant
 cover: 01.jpg
+subtitle: Exploring the city through a practice of elevation
 ---
 
 Exploring the city through a practice of elevation

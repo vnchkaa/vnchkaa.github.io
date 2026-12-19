@@ -3,6 +3,7 @@ title: Future.doc
 years: 2020
 type: participant
 cover: 01.jpg
+subtitle: A documentary performance
 ---
 
 The performance is based on monologues of teenagers aged 13–17 from 15 different cities. They talked about personal problems, views on politics, desires, traumas and the future.

@@ -3,6 +3,7 @@ title: Everyone Is Female, and Everyone Hates It
 years: 2020
 type: participant
 cover: 01.jpg
+subtitle: An online performance
 ---
 
 The second work in director Dmitry Volkostrelov’s series of online performances *Representation*. It is based on Andrea Long Chu’s book *Females*, published in Russian by V-A-C Press.

@@ -3,6 +3,7 @@ title: They Are Not Here
 years: 2023
 type: participant
 cover: 01.jpg
+subtitle: A performance
 ---
 
 Artem Tomilov contacts his friends in real time — a group of theatre and performance people whom some researchers counted as a “new wave”. What unites them is that in 2022 they left St Petersburg for other countries and cities without having planned to. You will learn where they are, what they are doing and what they want — those who until recently filled the space of St Petersburg.

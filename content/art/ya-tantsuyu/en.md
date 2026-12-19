@@ -3,6 +3,7 @@ title: I Dance While You Watch Me
 years: 2021
 type: participant
 cover: 01.jpg
+subtitle: A performance
 ---
 
 A performance by the nemkhat theatre company (Perm)

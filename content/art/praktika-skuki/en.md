@@ -3,6 +3,7 @@ title: A Practice of Boredom and Tragic Fun
 years: 2024
 type: participant
 cover: 01.jpg
+subtitle: A performance
 ---
 
 > Friends, I want to be honest with you. This is a boring performance, boring to the limit; boredom here is the main means of expression, the environment, the meaning, the set and the action. Boredom understood positively can radically rebuild this world. In boredom, competition disappears and that wonderful degree of distracted attention appears in which you are ready to take in any information, in any amount and from anyone, with interest.

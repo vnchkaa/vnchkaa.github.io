@@ -3,6 +3,7 @@ title: it’s all a dream, everything’s fine
 years: 2024
 type: participant
 cover: 01.jpg
+subtitle: A practice of radical lying down
 ---
 
 A practice of radical lying down

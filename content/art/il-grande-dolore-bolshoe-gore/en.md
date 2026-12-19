@@ -3,6 +3,7 @@ title: il grande dolore / great grief
 years: 2024
 type: participant
 cover: 01.jpg
+subtitle: A collective experience of grief and grieving
 ---
 
 A collective experience of grief and grieving
