@@ -34,6 +34,52 @@ subtitle: A contemporary theatre festival held annually in Bishkek
 [Belek](https://t.me/mestodfest/196) (Immersive performance)
 [Betme-Bet](https://t.me/mestodfest/206) (Performance)
 
+## Second festival, 2025
+
+[Festival opening](https://t.me/mestodfest/300) (A talk about the programme, a book market, a kurutob show and a party)
+[Belek](https://t.me/mestodfest/310) (An immersive performance at the abandoned Ulitka café)
+[A Lifetime Long](https://t.me/mestodfest/320) (A nostalgic performance made of metaphors and associations)
+[Sandyk](https://t.me/mestodfest/330) (An immersive performance about the regions of Kyrgyzstan)
+[Archive](https://t.me/mestodfest/340) (A visual promenade at a plastic recycling factory)
+[Khazyry](https://t.me/mestodfest/350) (A lads’ documentary about a Turkish boarding school in northern Kazakhstan)
+[Spirit of the City](https://t.me/mestodfest/359) (An audio promenade performance about returning home)
+[DIY Zamanbap Museum](https://t.me/mestodfest/369) (A workshop on creating an imaginary museum)
+[Atashka](https://t.me/mestodfest/379) (A reconstruction of a walk with grandfather along a childhood route)
+[Feel](https://t.me/mestodfest/389) (A sensory theatre workshop and the making of a performance)
+[Stained Glass](https://t.me/mestodfest/399) (An audio tour of the registry office, its history and people’s memories)
+[Book market](https://t.me/mestodfest/408)
+[coucou, how are you?](/en/art/coucou/) (A musical piece for collective performance)
+[Uncle Fantomas and Other Stories of Chyngyz Aidarov](/en/art/dyadya-fantomas/) (A video screening of the performance with a performative commentary)
+[Connections](https://t.me/mestodfest/438) (An immersive audio performance about the residents and guests of Bishkek)
+[The ABC of Contemporary Theatre](https://t.me/mestodfest/448) (A lecture by the festival’s co-curator)
+[Andijan Polka](https://t.me/mestodfest/449) (A performance about oneself and fear after the 2005 Andijan tragedy in Uzbekistan)
+[Eve/Lilith. The Fabric of Closeness](https://t.me/mestodfest/456) (A performance in a walnut grove)
+[Hi! I’m in Town!](/en/art/privet-ya-v-gorode/) (A game performance with no spectators about creating a utopian city)
+[Why I ... School?](https://t.me/mestodfest/476) (A performance about what it is like to return to school years)
+
+## Third festival, 2026
+
+[Memories of Art](https://t.me/mestodfest/636) (An immersive detective story)
+[Marat/Sade](https://t.me/mestodfest/694) (A walking performance)
+[Uncle Volodya and the Room of Wishes](https://t.me/mestodfest/684) (A game promenade through an anomalous zone)
+[TOO | MOUNTAIN](https://t.me/mestodfest/616) (An interdisciplinary performance)
+[Shakespeare. Storytelling](https://t.me/mestodfest/724) (An interactive performance)
+[A Game of Streets and Hearts](https://t.me/mestodfest/666) (A social game about love and heartbreak)
+[kisssssss](https://t.me/mestodfest/704) (A performance about kisses)
+[A Call That Will Be Answered](https://t.me/mestodfest/734) (A documentary performance)
+[How to Survive in Almaty Theatre](https://t.me/mestodfest/646) (A diss performance)
+[The Smoking Room](https://t.me/mestodfest/626) (A playful verbatim)
+[Heckler](https://t.me/mestodfest/714) (Dramedy)
+[Belek](https://t.me/mestodfest/586) (A café of impressions)
+[Yarlik](https://t.me/mestodfest/606) (A reconstruction of a walk)
+[Sandyk](https://t.me/mestodfest/576) (An immersive performance)
+[Connections](https://t.me/mestodfest/596) (An immersive audio performance)
+[Stained Glass](https://t.me/mestodfest/656) (A Telegram tour of the registry office)
+[Why I ... School](https://t.me/mestodfest/743) (A return performance)
+[Mapping on the Move](https://t.me/mestodfest/676) (An interactive promenade with a projector)
+[From Trauma to Resource](https://t.me/mestodfest/753) (An art therapy training)
+[Festival merch](https://t.me/mestodfest/755) (Linocut and a book market)
+
 ## Team
 
 Curators: Vanya Demidkin, Olcha Shchetinina and Roman Khuzin
