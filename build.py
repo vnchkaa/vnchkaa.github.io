@@ -512,6 +512,8 @@ def build():
             meta, md = read_md(CONTENT / key / f"{lang}.md")
             title = meta.get("title") or t["top"][key]
             body, lead = render(md)
+            if key == "bio":
+                body += cv
             body = f'<section class="hero hero-section"><h1 class="big"><span>{esc(title)}</span></h1></section>{body}{to_top(lang)}'
             write(f"{prefix(lang)}{key}/", page(lang, f"{key}/", title, plain(lead, 160) or {("publications", "ru"): "Интервью, рецензии, подкасты, статьи и редактура — Ваня Демидкин",
                  ("publications", "en"): "Interviews, reviews, podcasts, articles and editing — Vanya Demidkin",
