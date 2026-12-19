@@ -19,7 +19,7 @@ OUT = ROOT / "docs"
 
 LANGS = ["ru", "en"]
 CATS = ["art", "curating", "education"]
-PAGES = ["lectures"]  # особые страницы в «Образовательной»
+PAGES = ["lectures"]  # отдельные страницы вне «Моих проектов»: content/lectures → /lectures/
 
 T = {
     "ru": {
@@ -456,20 +456,20 @@ def build():
     shutil.copytree(STATIC, OUT / "static")
 
     # фото всех проектов и страниц
-    for sect in ["projects", "education"]:
-        for folder in (CONTENT / sect).iterdir():
+    for sect, folders in (("projects", list((CONTENT / "projects").iterdir())), ("", [CONTENT / k for k in PAGES])):
+        for folder in folders:
             if folder.is_dir():
                 for f in folder.iterdir():
                     if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp"):
-                        publish_image(f, OUT / "media" / sect / folder.name / f.name)
+                        publish_image(f, OUT / "media" / sect / folder.name / f.name if sect else OUT / "media" / folder.name / f.name)
 
     special = {}
     for key in PAGES:
-        folder = CONTENT / "education" / key
+        folder = CONTENT / key
         special[key] = {}
         for lang in LANGS:
             meta, body = read_md(folder / f"{lang}.md")
-            d = structure(body, f"/media/education/{key}/")
+            d = structure(body, f"/media/{key}/")
             d["title"] = meta.get("title", key)
             special[key][lang] = d
 
@@ -561,7 +561,8 @@ def build():
 
         for key in PAGES:
             d = special[key][lang]
-            path = f"education/{key}/"
+            path = f"{key}/"
+            write(f"{prefix(lang)}education/{key}/", redirect(f"{prefix(lang)}{path}"))
             write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]) or d.get("subtitle", ""),
                                                 project_body(lang, "education", d, "", wide=True)))
             urls.append(f"{prefix(lang)}{path}")
