@@ -1,6 +1,6 @@
 ---
 title: Perfobufet
-years: 2019–21
+years: 2019–2021
 type: author
 cover: 01.jpg
 subtitle: A theatre company
@@ -20,11 +20,11 @@ Artists Artem Tomilov, Roman Khuzin, Vanya Demidkin, Dmitry Belysh and Ivan Naum
 
 Call Tu Godot, 2021
 
-Love That Will Take Care of You, 2019–21
+Love That Will Take Care of You, 2019–2021
 
 Gestures, 2020
 
-Do Not Park Cars, 2019–20
+Do Not Park Cars, 2019–2020
 
 Trembling Drapes, 2020
 

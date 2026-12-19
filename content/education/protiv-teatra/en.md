@@ -1,6 +1,6 @@
 ---
 title: Against Theatre
-years: 2019–22
+years: 2019–2022
 cover: 01.jpg
 ---
 

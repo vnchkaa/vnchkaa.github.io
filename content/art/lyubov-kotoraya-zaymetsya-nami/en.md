@@ -1,6 +1,6 @@
 ---
 title: Love That Will Take Care of You
-years: 2019–21
+years: 2019–2021
 type: author
 cover: 01.jpg
 subtitle: A dance installation for parties
