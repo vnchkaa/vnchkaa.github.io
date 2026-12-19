@@ -208,17 +208,16 @@ def year_key(years):
 # ---------- сбор контента ----------
 def load_projects():
     items = []
-    for cat in CATS:
-        for folder in sorted((CONTENT / cat).iterdir()):
-            if not folder.is_dir() or folder.name in PAGES:
+    for folder in sorted((CONTENT / "projects").iterdir()):
+            if not folder.is_dir():
                 continue
-            p = {"slug": folder.name, "category": cat, "folder": folder}
+            p = {"slug": folder.name, "folder": folder}
             for lang in LANGS:
                 f = folder / f"{lang}.md"
                 if not f.exists():
                     continue
                 meta, body = read_md(f)
-                img_base = f"/media/{cat}/{folder.name}/"
+                img_base = f"/media/projects/{folder.name}/"
                 d = structure(body, img_base)
                 d["title"] = meta.get("title") or folder.name
                 d["subtitle"] = meta.get("subtitle", "")
@@ -228,6 +227,7 @@ def load_projects():
                 if meta.get("cover"):
                     p.setdefault("cover", img_base + meta["cover"])
                 p.setdefault("order", meta.get("order"))
+                p.setdefault("lists", [x.strip() for x in meta.get("lists", "").split(",") if x.strip() in CATS])
             if "ru" not in p:
                 continue
             if not p.get("cover"):
@@ -363,7 +363,7 @@ def project_body(lang, cat, d, years, wide=False):
 
 def cat_lists(lang, cat, projects, special):
     t = T[lang]
-    items = [p for p in projects if p["category"] == cat and p.get(lang)]
+    items = [p for p in projects if cat in p["lists"] and p.get(lang)]
     groups = [("author", [p for p in items if p.get("sub") != "participant"]),
               ("participant", [p for p in items if p.get("sub") == "participant"])] \
         if cat == "art" else [(None, items)]
@@ -372,7 +372,7 @@ def cat_lists(lang, cat, projects, special):
         if group:
             label = t["sub"][sub] if sub else {"curating": t["cur_projects"], "education": t["edu_projects"]}.get(cat, t["sub"][None])
             lists += table(label, "".join(
-                f'<a class="row" href="{prefix(lang)}{cat}/{p["slug"]}/">'
+                f'<a class="row" href="{prefix(lang)}projects/{p["slug"]}/">'
                 f'<span class="c-years">{esc(p["years"])}</span>'
                 f'<span class="c-main"><span class="r-title">{esc(p[lang]["title"])}</span>'
                 f'<span class="r-sub">{esc(p[lang]["subtitle"] or first_sentence(p[lang]["lead"]))}</span></span></a>'
@@ -456,12 +456,12 @@ def build():
     shutil.copytree(STATIC, OUT / "static")
 
     # фото всех проектов и страниц
-    for cat in CATS:
-        for folder in (CONTENT / cat).iterdir():
+    for sect in ["projects", "education"]:
+        for folder in (CONTENT / sect).iterdir():
             if folder.is_dir():
                 for f in folder.iterdir():
                     if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp"):
-                        publish_image(f, OUT / "media" / cat / folder.name / f.name)
+                        publish_image(f, OUT / "media" / sect / folder.name / f.name)
 
     special = {}
     for key in PAGES:
@@ -542,18 +542,22 @@ def build():
         write(f"{prefix(lang)}education/texts/", redirect(f"{prefix(lang)}publications/"))
 
         for cat in CATS:
-            items = [p for p in projects if p["category"] == cat and p.get(lang)]
             # старый адрес раздела ведёт на нужное место страницы «Проекты»
             write(f"{prefix(lang)}{cat}/", redirect(f"{prefix(lang)}projects/#{cat}"))
-            for p in items:
-                d = p[lang]
-                path = f"{cat}/{p['slug']}/"
-                other = "en" if lang == "ru" else "ru"
-                alt = path if p.get(other) else "projects/"
-                write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]) or d.get("subtitle", ""),
-                                                    project_body(lang, cat, d, p["years"]),
-                                                    image=p.get("cover"), alt_path=alt))
-                urls.append(f"{prefix(lang)}{path}")
+        for p in projects:
+            if not p.get(lang):
+                continue
+            d = p[lang]
+            path = f"projects/{p['slug']}/"
+            other = "en" if lang == "ru" else "ru"
+            alt = path if p.get(other) else "projects/"
+            write(f"{prefix(lang)}{path}", page(lang, path, d["title"], plain(d["lead"]) or d.get("subtitle", ""),
+                                                project_body(lang, (p["lists"] or ["art"])[0], d, p["years"]),
+                                                image=p.get("cover"), alt_path=alt))
+            urls.append(f"{prefix(lang)}{path}")
+            # старые адреса (/art/…, /curating/…, /education/…) перебрасывают на новый
+            for cat in p["lists"]:
+                write(f"{prefix(lang)}{cat}/{p['slug']}/", redirect(f"{prefix(lang)}{path}"))
 
         for key in PAGES:
             d = special[key][lang]
@@ -575,7 +579,7 @@ def build():
     (OUT / ".nojekyll").write_text("")
     if site.get("custom_domain"):
         (OUT / "CNAME").write_text(site["custom_domain"] + "\n")
-    missing = [f'{p["category"]}/{p["slug"]}' for p in projects if not p.get("en")]
+    missing = [f'projects/{p["slug"]}' for p in projects if not p.get("en")]
     print(f"Готово: {len(urls)} страниц. Без английской версии: {len(missing)}")
     for m in missing:
         print("  ", m)
