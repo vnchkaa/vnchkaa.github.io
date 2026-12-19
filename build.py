@@ -157,10 +157,29 @@ def sections(text):
     return [dict(s, text="\n".join(s["text"]).strip()) for s in out if "\n".join(s["text"]).strip()]
 
 
+# строка списка: «[Название](ссылка) (подпись)», слева можно «Текст: » перед ссылкой
+LIST_LINE = re.compile(r"^(?:([^\[\]]*?):\s+)?\[([^\]]+)\]\((\S+?)\)(?:\s*\((.*)\))?$")
+
+
+def list_table(title, rows):
+    html_rows = ""
+    for left, name, url, note in rows:
+        ext = url.startswith("http") and SITE_URL not in url
+        attrs = ' target="_blank" rel="noopener"' if ext else ""
+        html_rows += (f'<a class="row" href="{esc(url)}"{attrs}><span class="c-years">{esc(left or "")}</span>'
+                      f'<span class="c-main"><span class="r-title">{esc(name)}</span>'
+                      + (f'<span class="r-sub">{esc(note)}</span>' if note else "") + '</span></a>')
+    return table(esc(title), html_rows)
+
+
 def structure(text, img_base):
     """lead — крупный текст справа; meta — секции слева; media — фото внизу."""
-    lead, meta, media = [], [], []
+    lead, meta, media, lists = [], [], [], []
     for s in sections(text):
+        lines = [l.strip() for l in s["text"].splitlines() if l.strip()]
+        if s["title"] and lines and all(LIST_LINE.match(l) for l in lines):
+            lists.append({"title": s["title"], "rows": [LIST_LINE.match(l).groups() for l in lines]})
+            continue
         h = md_html(s["text"], img_base)
         t = (s["title"] or "").lower()
         has_media = 'class="gallery"' in h or 'class="video"' in h
@@ -178,7 +197,7 @@ def structure(text, img_base):
         if txt.strip():
             (lead if is_desc else meta).append({"title": None if is_desc else s["title"], "html": txt})
         media.append({"title": None, "html": med})
-    return {"lead": "".join(x["html"] for x in lead), "meta": meta, "media": media}
+    return {"lead": "".join(x["html"] for x in lead), "meta": meta, "media": media, "lists": lists}
 
 
 def year_key(years):
@@ -336,6 +355,7 @@ def project_body(lang, cat, d, years, wide=False):
     </div>
     <div class="lead">{d['lead']}</div>
   </section>
+  {"".join(list_table(l["title"], l["rows"]) for l in d.get("lists", []))}
   {media}
 </article>
 """

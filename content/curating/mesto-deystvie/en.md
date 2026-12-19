@@ -17,6 +17,23 @@ subtitle: A contemporary theatre festival held annually in Bishkek
 
 [Read more about the festival](https://t.me/mestodfest/216) (in Russian).
 
+## First festival, 2024
+
+[I Take Off from the Ground](/en/art/ya-otryvayus-ot-zemli/) (Performance)
+[Yarlik](/en/art/yarlik/) (Performance)
+[Paths](https://t.me/mestodfest/100) (Installation performance)
+[The ABC of Site-Specific Theatre](https://t.me/mestodfest/110) (Lecture)
+[My Little Garden](https://t.me/mestodfest/116) (Performance)
+[Connections](https://t.me/mestodfest/126) (Immersive audio performance)
+[Echo of VDNKh](https://t.me/mestodfest/136) (Physical performance)
+[Man and Cosmos](https://t.me/mestodfest/146) (A testimony of memory)
+[Uncle Volodya](https://t.me/mestodfest/156) (A master class in tightening nuts)
+[Uncle Fantomas and Other Stories of Chyngyz Aidarov](/en/art/dyadya-fantomas/) (Performative tour-game)
+[Spirit of the City](https://t.me/mestodfest/176) (Audio promenade performance)
+[A Game of Streets and Hearts](https://t.me/mestodfest/186) (A social game about love and heartbreak)
+[Belek](https://t.me/mestodfest/196) (Immersive performance)
+[Betme-Bet](https://t.me/mestodfest/206) (Performance)
+
 ## Team
 
 Curators: Vanya Demidkin, Olcha Shchetinina and Roman Khuzin
