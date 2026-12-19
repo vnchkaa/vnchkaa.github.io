@@ -507,7 +507,6 @@ def build():
   </div>
   <div class="lead">{bio}</div>
 </section>
-{cv}
 """
         person = {
             "@context": "https://schema.org", "@type": "Person", "name": t["name"],
