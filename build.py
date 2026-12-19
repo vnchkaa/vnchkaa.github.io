@@ -294,11 +294,23 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
 """
 
 
+def space_dashes(html_text):
+    """Тире между цифрами (2019–2021) — в отдельный span с отступом в 1px; только в тексте, не в атрибутах и скриптах."""
+    out, pos = [], 0
+    for m in re.finditer(r"<(script|style|title)\b.*?</\1>|<[^>]*>", html_text, flags=re.S):
+        out.append(re.sub(r"(?<=\d)–(?=\d)", '<span class="dash">–</span>', html_text[pos:m.start()]))
+        out.append(m.group(0)); pos = m.end()
+    out.append(re.sub(r"(?<=\d)–(?=\d)", '<span class="dash">–</span>', html_text[pos:]))
+    return "".join(out)
+
+
 def write(path, text):
     p = OUT / path.lstrip("/")
     if path.endswith("/") or path == "":
         p = p / "index.html"
     p.parent.mkdir(parents=True, exist_ok=True)
+    if p.suffix == ".html":
+        text = space_dashes(text)
     p.write_text(text, encoding="utf-8")
 
 
