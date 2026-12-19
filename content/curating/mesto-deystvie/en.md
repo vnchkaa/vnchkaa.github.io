@@ -19,7 +19,7 @@ subtitle: A contemporary theatre festival held annually in Bishkek
 
 ## First festival, 2024
 
-[I Take Off from the Ground](/en/art/ya-otryvayus-ot-zemli/) (Performance)
+[I’m Lifting Off the Ground](/en/art/ya-otryvayus-ot-zemli/) (Performance)
 [Yarlik](/en/art/yarlik/) (Performance)
 [Paths](https://t.me/mestodfest/100) (Installation performance)
 [The ABC of Site-Specific Theatre](https://t.me/mestodfest/110) (Lecture)
