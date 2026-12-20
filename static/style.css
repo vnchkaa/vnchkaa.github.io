@@ -74,7 +74,7 @@
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
-body { margin: 0; background: #fff; color: var(--fg); font-size: 20px; line-height: 1.3; font-weight: 525; }
+body { margin: 0; background: #fff; color: var(--fg); font-size: 20px; line-height: 1.3; font-weight: 525; letter-spacing: -0.005em; }
 a { color: inherit; text-decoration: none; text-decoration-skip-ink: none; text-underline-offset: 5px; }
 img { max-width: 100%; height: auto; display: block; }
 
@@ -101,7 +101,7 @@ main { padding: 0 var(--pad) 80px; }
 
 /* Огромный заголовок: чёрная строка + серая строка */
 .hero { padding: 0 0 56px; }
-.big { margin: calc(2px - 0.1em) 0 0; font-weight: 525; font-size: clamp(44px, 8.2vw, 150px); line-height: 0.98; letter-spacing: -0.035em; }
+.big { margin: calc(2px - 0.1em) 0 0; font-weight: 525; font-size: clamp(44px, 8.2vw, 150px); line-height: 0.98; letter-spacing: -0.04em; }
 .big span { display: block; }
 .big .grey { color: var(--light); }
 
@@ -113,7 +113,7 @@ main { padding: 0 var(--pad) 80px; }
 .meta .m-block { margin-bottom: 22px; }
 .meta a, .lead a, .media a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .meta blockquote { margin: 0 0 12px; }
-.lead { font-size: clamp(22px, 2.1vw, 34px); line-height: 1.22; letter-spacing: -0.01em; }
+.lead { font-size: clamp(22px, 2.1vw, 34px); line-height: 1.22; letter-spacing: -0.015em; }
 .lead p { margin: 0 0 0.9em; }
 .lead h3 { font-size: inherit; font-weight: 525; color: var(--grey); margin: 1.2em 0 0.3em; }
 .lead blockquote { margin: 0 0 0.9em; }
@@ -155,7 +155,7 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2.
 @media (max-width: 860px) {
   body { font-size: 18px; }
   .site-header { grid-template-columns: 1fr auto; gap: 6px 10px; }
-  .nav { grid-column: 1 / -1; grid-row: 2; margin-left: 0; gap: 10px; font-size: 13.5px; flex-wrap: wrap; letter-spacing: -0.01em; }
+  .nav { grid-column: 1 / -1; grid-row: 2; margin-left: 0; gap: 10px; font-size: 13.5px; flex-wrap: wrap; letter-spacing: -0.015em; }
   .split { grid-template-columns: 1fr; gap: 28px; }
   .split .lead { order: -1; }
   .row { grid-template-columns: 1fr; gap: 0; }
@@ -174,7 +174,7 @@ a.row:hover .r-title { text-decoration: underline; text-decoration-thickness: 2.
 /* Страница «Проекты»: разделы подряд */
 .cat { scroll-margin-top: 64px; margin-top: 0; }
 .cat + .cat { margin-top: 0; }
-.sec-h { margin: 0 0 28px; font-weight: 525; font-size: clamp(30px, 3.6vw, 64px); line-height: 1.02; letter-spacing: -0.025em; }
+.sec-h { margin: 0 0 28px; font-weight: 525; font-size: clamp(30px, 3.6vw, 64px); line-height: 1.02; letter-spacing: -0.03em; }
 
 /* Биография */
 .prose-text { font-size: 20px; line-height: 1.35; max-width: 46em; }
