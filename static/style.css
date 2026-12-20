@@ -218,3 +218,5 @@ div.row a:hover { text-decoration-thickness: 2.5px; }
 .dash { margin: 0 1px; }
 .big .dash, .dash { display: inline !important; }
 strong, b { font-weight: 525; }
+.big, .lead, .meta { overflow-wrap: break-word; }
+.split > * { min-width: 0; }

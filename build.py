@@ -316,13 +316,22 @@ def page(lang, path, title, description, body, image=None, alt_path=None, extra_
 """
 
 
+SHORT_WORDS = re.compile(r"(?<![\w\-])((?:[А-Яа-яЁё]{1,2}|[Дд]ля|[Бб]ез|[Пп]од|[Нн]ад|[Пп]ри|[Пп]ро|[Оо]бо|[Ии]зо|[Пп]ред)) (?=[\w«(\[\"“])")
+
+
+def typo(text):
+    """Тире между цифрами — с отступом; короткие слова (предлоги, союзы) не остаются в конце строки."""
+    text = re.sub(r"(?<=\d)–(?=\d)", '<span class="dash">–</span>', text)
+    return SHORT_WORDS.sub("\\1\u00a0", text)
+
+
 def space_dashes(html_text):
     """Тире между цифрами (2019–2021) — в отдельный span с отступом в 1px; только в тексте, не в атрибутах и скриптах."""
     out, pos = [], 0
     for m in re.finditer(r"<(script|style|title)\b.*?</\1>|<[^>]*>", html_text, flags=re.S):
-        out.append(re.sub(r"(?<=\d)–(?=\d)", '<span class="dash">–</span>', html_text[pos:m.start()]))
+        out.append(typo(html_text[pos:m.start()]))
         out.append(m.group(0)); pos = m.end()
-    out.append(re.sub(r"(?<=\d)–(?=\d)", '<span class="dash">–</span>', html_text[pos:]))
+    out.append(typo(html_text[pos:]))
     return "".join(out)
 
 
